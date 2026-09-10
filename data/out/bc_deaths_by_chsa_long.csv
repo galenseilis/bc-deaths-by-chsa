@@ -48159,8 +48159,8 @@ year,chsa_code,chsa_name,month,deaths
 2025,1462,Williams Lake/East Cariboo,Feb,26
 2025,1462,Williams Lake/East Cariboo,Mar,26
 2025,1462,Williams Lake/East Cariboo,Apr,36
-2025,1462,Williams Lake/East Cariboo,May,36
-2025,1462,Williams Lake/East Cariboo,Jun,19
+2025,1462,Williams Lake/East Cariboo,May,35
+2025,1462,Williams Lake/East Cariboo,Jun,20
 2025,1462,Williams Lake/East Cariboo,Jul,22
 2025,1462,Williams Lake/East Cariboo,Aug,23
 2025,1462,Williams Lake/East Cariboo,Sep,16
@@ -48274,7 +48274,7 @@ year,chsa_code,chsa_name,month,deaths
 2025,2133,West Abbotsford,Sep,47
 2025,2133,West Abbotsford,Oct,53
 2025,2133,West Abbotsford,Nov,49
-2025,2133,West Abbotsford,Dec,55
+2025,2133,West Abbotsford,Dec,56
 2025,2134,Abbotsford Rural,Jan,11
 2025,2134,Abbotsford Rural,Feb,18
 2025,2134,Abbotsford Rural,Mar,14
@@ -50489,35 +50489,40 @@ year,chsa_code,chsa_name,month,deaths
 2026,1110,Fernie,Apr,9
 2026,1110,Fernie,May,6
 2026,1110,Fernie,Jun,15
-2026,1110,Fernie,Jul,9
+2026,1110,Fernie,Jul,10
+2026,1110,Fernie,Aug,13
 2026,1120,Cranbrook,Jan,38
 2026,1120,Cranbrook,Feb,33
 2026,1120,Cranbrook,Mar,22
 2026,1120,Cranbrook,Apr,21
 2026,1120,Cranbrook,May,17
 2026,1120,Cranbrook,Jun,22
-2026,1120,Cranbrook,Jul,23
+2026,1120,Cranbrook,Jul,29
+2026,1120,Cranbrook,Aug,16
 2026,1130,Kimberley,Jan,10
 2026,1130,Kimberley,Feb,9
 2026,1130,Kimberley,Mar,10
 2026,1130,Kimberley,Apr,7
 2026,1130,Kimberley,May,10
 2026,1130,Kimberley,Jun,10
-2026,1130,Kimberley,Jul,6
+2026,1130,Kimberley,Jul,8
+2026,1130,Kimberley,Aug,8
 2026,1140,Windermere,Jan,11
 2026,1140,Windermere,Feb,11
 2026,1140,Windermere,Mar,13
 2026,1140,Windermere,Apr,9
 2026,1140,Windermere,May,6
 2026,1140,Windermere,Jun,13
-2026,1140,Windermere,Jul,15
+2026,1140,Windermere,Jul,16
+2026,1140,Windermere,Aug,7
 2026,1150,Creston,Jan,21
 2026,1150,Creston,Feb,14
 2026,1150,Creston,Mar,15
 2026,1150,Creston,Apr,13
 2026,1150,Creston,May,18
 2026,1150,Creston,Jun,13
-2026,1150,Creston,Jul,12
+2026,1150,Creston,Jul,13
+2026,1150,Creston,Aug,13
 2026,1160,Golden,Jan,1
 2026,1160,Golden,Feb,4
 2026,1160,Golden,Mar,6
@@ -50525,48 +50530,55 @@ year,chsa_code,chsa_name,month,deaths
 2026,1160,Golden,May,1
 2026,1160,Golden,Jun,3
 2026,1160,Golden,Jul,3
+2026,1160,Golden,Aug,2
 2026,1210,Kootenay Lake,Jan,6
 2026,1210,Kootenay Lake,Feb,0
 2026,1210,Kootenay Lake,Mar,2
 2026,1210,Kootenay Lake,Apr,2
-2026,1210,Kootenay Lake,May,2
+2026,1210,Kootenay Lake,May,3
 2026,1210,Kootenay Lake,Jun,3
 2026,1210,Kootenay Lake,Jul,4
+2026,1210,Kootenay Lake,Aug,3
 2026,1220,Nelson,Jan,20
 2026,1220,Nelson,Feb,12
 2026,1220,Nelson,Mar,21
 2026,1220,Nelson,Apr,21
 2026,1220,Nelson,May,20
 2026,1220,Nelson,Jun,22
-2026,1220,Nelson,Jul,14
+2026,1220,Nelson,Jul,18
+2026,1220,Nelson,Aug,21
 2026,1230,Castlegar,Jan,10
 2026,1230,Castlegar,Feb,15
 2026,1230,Castlegar,Mar,10
 2026,1230,Castlegar,Apr,13
 2026,1230,Castlegar,May,11
 2026,1230,Castlegar,Jun,12
-2026,1230,Castlegar,Jul,8
+2026,1230,Castlegar,Jul,9
+2026,1230,Castlegar,Aug,11
 2026,1240,Arrow Lakes,Jan,7
 2026,1240,Arrow Lakes,Feb,3
 2026,1240,Arrow Lakes,Mar,8
 2026,1240,Arrow Lakes,Apr,8
 2026,1240,Arrow Lakes,May,12
 2026,1240,Arrow Lakes,Jun,2
-2026,1240,Arrow Lakes,Jul,2
+2026,1240,Arrow Lakes,Jul,4
+2026,1240,Arrow Lakes,Aug,5
 2026,1250,Trail,Jan,24
 2026,1250,Trail,Feb,24
 2026,1250,Trail,Mar,23
 2026,1250,Trail,Apr,16
 2026,1250,Trail,May,18
 2026,1250,Trail,Jun,19
-2026,1250,Trail,Jul,12
+2026,1250,Trail,Jul,14
+2026,1250,Trail,Aug,14
 2026,1260,Grand Forks,Jan,16
 2026,1260,Grand Forks,Feb,12
 2026,1260,Grand Forks,Mar,15
 2026,1260,Grand Forks,Apr,15
 2026,1260,Grand Forks,May,16
 2026,1260,Grand Forks,Jun,12
-2026,1260,Grand Forks,Jul,9
+2026,1260,Grand Forks,Jul,13
+2026,1260,Grand Forks,Aug,16
 2026,1270,Kettle Valley,Jan,10
 2026,1270,Kettle Valley,Feb,2
 2026,1270,Kettle Valley,Mar,5
@@ -50574,104 +50586,119 @@ year,chsa_code,chsa_name,month,deaths
 2026,1270,Kettle Valley,May,5
 2026,1270,Kettle Valley,Jun,1
 2026,1270,Kettle Valley,Jul,1
+2026,1270,Kettle Valley,Aug,3
 2026,1310,Southern Okanagan,Jan,39
 2026,1310,Southern Okanagan,Feb,20
 2026,1310,Southern Okanagan,Mar,26
 2026,1310,Southern Okanagan,Apr,33
 2026,1310,Southern Okanagan,May,27
-2026,1310,Southern Okanagan,Jun,24
-2026,1310,Southern Okanagan,Jul,32
+2026,1310,Southern Okanagan,Jun,25
+2026,1310,Southern Okanagan,Jul,35
+2026,1310,Southern Okanagan,Aug,28
 2026,1320,Penticton,Jan,67
 2026,1320,Penticton,Feb,71
 2026,1320,Penticton,Mar,64
 2026,1320,Penticton,Apr,46
-2026,1320,Penticton,May,57
-2026,1320,Penticton,Jun,53
-2026,1320,Penticton,Jul,44
+2026,1320,Penticton,May,58
+2026,1320,Penticton,Jun,54
+2026,1320,Penticton,Jul,56
+2026,1320,Penticton,Aug,44
 2026,1330,Keremeos,Jan,14
 2026,1330,Keremeos,Feb,7
 2026,1330,Keremeos,Mar,11
 2026,1330,Keremeos,Apr,7
 2026,1330,Keremeos,May,10
 2026,1330,Keremeos,Jun,2
-2026,1330,Keremeos,Jul,7
+2026,1330,Keremeos,Jul,8
+2026,1330,Keremeos,Aug,6
 2026,1340,Princeton,Jan,3
 2026,1340,Princeton,Feb,4
 2026,1340,Princeton,Mar,12
 2026,1340,Princeton,Apr,4
 2026,1340,Princeton,May,12
 2026,1340,Princeton,Jun,14
-2026,1340,Princeton,Jul,9
+2026,1340,Princeton,Jul,10
+2026,1340,Princeton,Aug,4
 2026,1350,Armstrong/Spallumcheen,Jan,9
 2026,1350,Armstrong/Spallumcheen,Feb,5
 2026,1350,Armstrong/Spallumcheen,Mar,10
 2026,1350,Armstrong/Spallumcheen,Apr,12
 2026,1350,Armstrong/Spallumcheen,May,8
 2026,1350,Armstrong/Spallumcheen,Jun,7
-2026,1350,Armstrong/Spallumcheen,Jul,10
+2026,1350,Armstrong/Spallumcheen,Jul,11
+2026,1350,Armstrong/Spallumcheen,Aug,10
 2026,1361,Vernon Centre/Coldstream,Jan,58
 2026,1361,Vernon Centre/Coldstream,Feb,72
 2026,1361,Vernon Centre/Coldstream,Mar,70
 2026,1361,Vernon Centre/Coldstream,Apr,61
 2026,1361,Vernon Centre/Coldstream,May,53
 2026,1361,Vernon Centre/Coldstream,Jun,63
-2026,1361,Vernon Centre/Coldstream,Jul,54
+2026,1361,Vernon Centre/Coldstream,Jul,68
+2026,1361,Vernon Centre/Coldstream,Aug,46
 2026,1362,North Okanagan/Lumby,Jan,13
 2026,1362,North Okanagan/Lumby,Feb,16
 2026,1362,North Okanagan/Lumby,Mar,13
 2026,1362,North Okanagan/Lumby,Apr,13
 2026,1362,North Okanagan/Lumby,May,19
 2026,1362,North Okanagan/Lumby,Jun,12
-2026,1362,North Okanagan/Lumby,Jul,6
+2026,1362,North Okanagan/Lumby,Jul,11
+2026,1362,North Okanagan/Lumby,Aug,8
 2026,1371,Central Okanagan Rural West,Jan,8
 2026,1371,Central Okanagan Rural West,Feb,8
 2026,1371,Central Okanagan Rural West,Mar,3
 2026,1371,Central Okanagan Rural West,Apr,3
 2026,1371,Central Okanagan Rural West,May,9
 2026,1371,Central Okanagan Rural West,Jun,2
-2026,1371,Central Okanagan Rural West,Jul,7
+2026,1371,Central Okanagan Rural West,Jul,8
+2026,1371,Central Okanagan Rural West,Aug,10
 2026,1372,West Kelowna,Jan,39
 2026,1372,West Kelowna,Feb,45
 2026,1372,West Kelowna,Mar,50
 2026,1372,West Kelowna,Apr,32
 2026,1372,West Kelowna,May,39
 2026,1372,West Kelowna,Jun,36
-2026,1372,West Kelowna,Jul,43
+2026,1372,West Kelowna,Jul,44
+2026,1372,West Kelowna,Aug,35
 2026,1373,Lake Country,Jan,6
 2026,1373,Lake Country,Feb,10
 2026,1373,Lake Country,Mar,13
 2026,1373,Lake Country,Apr,4
 2026,1373,Lake Country,May,4
 2026,1373,Lake Country,Jun,12
-2026,1373,Lake Country,Jul,7
+2026,1373,Lake Country,Jul,10
+2026,1373,Lake Country,Aug,6
 2026,1374,Glenmore,Jan,32
 2026,1374,Glenmore,Feb,33
 2026,1374,Glenmore,Mar,26
 2026,1374,Glenmore,Apr,22
 2026,1374,Glenmore,May,24
 2026,1374,Glenmore,Jun,34
-2026,1374,Glenmore,Jul,24
+2026,1374,Glenmore,Jul,29
+2026,1374,Glenmore,Aug,25
 2026,1375,Downtown Kelowna,Jan,72
 2026,1375,Downtown Kelowna,Feb,70
 2026,1375,Downtown Kelowna,Mar,57
 2026,1375,Downtown Kelowna,Apr,49
-2026,1375,Downtown Kelowna,May,54
+2026,1375,Downtown Kelowna,May,55
 2026,1375,Downtown Kelowna,Jun,49
-2026,1375,Downtown Kelowna,Jul,57
+2026,1375,Downtown Kelowna,Jul,70
+2026,1375,Downtown Kelowna,Aug,46
 2026,1376,Rutland,Jan,30
 2026,1376,Rutland,Feb,29
 2026,1376,Rutland,Mar,31
 2026,1376,Rutland,Apr,22
 2026,1376,Rutland,May,25
 2026,1376,Rutland,Jun,33
-2026,1376,Rutland,Jul,18
+2026,1376,Rutland,Jul,24
+2026,1376,Rutland,Aug,21
 2026,1377,Okanagan Mission,Jan,25
 2026,1377,Okanagan Mission,Feb,10
 2026,1377,Okanagan Mission,Mar,13
 2026,1377,Okanagan Mission,Apr,14
 2026,1377,Okanagan Mission,May,6
 2026,1377,Okanagan Mission,Jun,12
-2026,1377,Okanagan Mission,Jul,8
+2026,1377,Okanagan Mission,Jul,10
+2026,1377,Okanagan Mission,Aug,18
 2026,1378,Central Okanagan Rural East,Jan,2
 2026,1378,Central Okanagan Rural East,Feb,0
 2026,1378,Central Okanagan Rural East,Mar,0
@@ -50679,20 +50706,23 @@ year,chsa_code,chsa_name,month,deaths
 2026,1378,Central Okanagan Rural East,May,2
 2026,1378,Central Okanagan Rural East,Jun,0
 2026,1378,Central Okanagan Rural East,Jul,0
+2026,1378,Central Okanagan Rural East,Aug,0
 2026,1380,Summerland,Jan,15
 2026,1380,Summerland,Feb,11
 2026,1380,Summerland,Mar,21
 2026,1380,Summerland,Apr,19
 2026,1380,Summerland,May,16
 2026,1380,Summerland,Jun,17
-2026,1380,Summerland,Jul,8
+2026,1380,Summerland,Jul,10
+2026,1380,Summerland,Aug,14
 2026,1390,Enderby,Jan,7
 2026,1390,Enderby,Feb,8
 2026,1390,Enderby,Mar,7
 2026,1390,Enderby,Apr,7
 2026,1390,Enderby,May,6
-2026,1390,Enderby,Jun,5
-2026,1390,Enderby,Jul,6
+2026,1390,Enderby,Jun,6
+2026,1390,Enderby,Jul,8
+2026,1390,Enderby,Aug,11
 2026,1410,Revelstoke,Jan,1
 2026,1410,Revelstoke,Feb,6
 2026,1410,Revelstoke,Mar,9
@@ -50700,41 +50730,47 @@ year,chsa_code,chsa_name,month,deaths
 2026,1410,Revelstoke,May,6
 2026,1410,Revelstoke,Jun,4
 2026,1410,Revelstoke,Jul,6
+2026,1410,Revelstoke,Aug,2
 2026,1420,Salmon Arm,Jan,59
 2026,1420,Salmon Arm,Feb,37
 2026,1420,Salmon Arm,Mar,46
 2026,1420,Salmon Arm,Apr,40
 2026,1420,Salmon Arm,May,38
 2026,1420,Salmon Arm,Jun,38
-2026,1420,Salmon Arm,Jul,34
+2026,1420,Salmon Arm,Jul,40
+2026,1420,Salmon Arm,Aug,36
 2026,1431,Kamloops Centre North,Jan,72
 2026,1431,Kamloops Centre North,Feb,57
 2026,1431,Kamloops Centre North,Mar,62
 2026,1431,Kamloops Centre North,Apr,74
 2026,1431,Kamloops Centre North,May,52
 2026,1431,Kamloops Centre North,Jun,41
-2026,1431,Kamloops Centre North,Jul,43
+2026,1431,Kamloops Centre North,Jul,49
+2026,1431,Kamloops Centre North,Aug,41
 2026,1432,Kamloops Centre South,Jan,49
 2026,1432,Kamloops Centre South,Feb,40
 2026,1432,Kamloops Centre South,Mar,37
 2026,1432,Kamloops Centre South,Apr,41
 2026,1432,Kamloops Centre South,May,31
 2026,1432,Kamloops Centre South,Jun,36
-2026,1432,Kamloops Centre South,Jul,30
+2026,1432,Kamloops Centre South,Jul,38
+2026,1432,Kamloops Centre South,Aug,25
 2026,1433,Lower Thompson,Jan,19
 2026,1433,Lower Thompson,Feb,24
 2026,1433,Lower Thompson,Mar,10
 2026,1433,Lower Thompson,Apr,19
 2026,1433,Lower Thompson,May,13
-2026,1433,Lower Thompson,Jun,15
-2026,1433,Lower Thompson,Jul,11
+2026,1433,Lower Thompson,Jun,16
+2026,1433,Lower Thompson,Jul,15
+2026,1433,Lower Thompson,Aug,8
 2026,1440,100 Mile House,Jan,20
 2026,1440,100 Mile House,Feb,17
 2026,1440,100 Mile House,Mar,24
 2026,1440,100 Mile House,Apr,13
 2026,1440,100 Mile House,May,15
-2026,1440,100 Mile House,Jun,17
-2026,1440,100 Mile House,Jul,12
+2026,1440,100 Mile House,Jun,18
+2026,1440,100 Mile House,Jul,16
+2026,1440,100 Mile House,Aug,15
 2026,1450,North Thompson,Jan,7
 2026,1450,North Thompson,Feb,4
 2026,1450,North Thompson,Mar,2
@@ -50742,6 +50778,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,1450,North Thompson,May,2
 2026,1450,North Thompson,Jun,6
 2026,1450,North Thompson,Jul,4
+2026,1450,North Thompson,Aug,1
 2026,1461,West Cariboo,Jan,3
 2026,1461,West Cariboo,Feb,2
 2026,1461,West Cariboo,Mar,4
@@ -50749,13 +50786,15 @@ year,chsa_code,chsa_name,month,deaths
 2026,1461,West Cariboo,May,2
 2026,1461,West Cariboo,Jun,4
 2026,1461,West Cariboo,Jul,2
+2026,1461,West Cariboo,Aug,3
 2026,1462,Williams Lake/East Cariboo,Jan,24
 2026,1462,Williams Lake/East Cariboo,Feb,23
 2026,1462,Williams Lake/East Cariboo,Mar,18
 2026,1462,Williams Lake/East Cariboo,Apr,21
 2026,1462,Williams Lake/East Cariboo,May,25
 2026,1462,Williams Lake/East Cariboo,Jun,24
-2026,1462,Williams Lake/East Cariboo,Jul,17
+2026,1462,Williams Lake/East Cariboo,Jul,20
+2026,1462,Williams Lake/East Cariboo,Aug,12
 2026,1470,Lillooet,Jan,5
 2026,1470,Lillooet,Feb,5
 2026,1470,Lillooet,Mar,6
@@ -50763,13 +50802,15 @@ year,chsa_code,chsa_name,month,deaths
 2026,1470,Lillooet,May,8
 2026,1470,Lillooet,Jun,1
 2026,1470,Lillooet,Jul,2
+2026,1470,Lillooet,Aug,5
 2026,1480,South Cariboo,Jan,5
 2026,1480,South Cariboo,Feb,6
 2026,1480,South Cariboo,Mar,7
 2026,1480,South Cariboo,Apr,8
 2026,1480,South Cariboo,May,6
 2026,1480,South Cariboo,Jun,9
-2026,1480,South Cariboo,Jul,5
+2026,1480,South Cariboo,Jul,7
+2026,1480,South Cariboo,Aug,7
 2026,1490,Merritt,Jan,18
 2026,1490,Merritt,Feb,15
 2026,1490,Merritt,Mar,14
@@ -50777,69 +50818,79 @@ year,chsa_code,chsa_name,month,deaths
 2026,1490,Merritt,May,16
 2026,1490,Merritt,Jun,9
 2026,1490,Merritt,Jul,12
+2026,1490,Merritt,Aug,7
 2026,2110,Hope,Jan,13
 2026,2110,Hope,Feb,16
 2026,2110,Hope,Mar,15
 2026,2110,Hope,Apr,10
 2026,2110,Hope,May,9
 2026,2110,Hope,Jun,13
-2026,2110,Hope,Jul,5
+2026,2110,Hope,Jul,7
+2026,2110,Hope,Aug,8
 2026,2121,South Chilliwack,Jan,41
 2026,2121,South Chilliwack,Feb,35
 2026,2121,South Chilliwack,Mar,47
 2026,2121,South Chilliwack,Apr,38
 2026,2121,South Chilliwack,May,42
 2026,2121,South Chilliwack,Jun,44
-2026,2121,South Chilliwack,Jul,22
+2026,2121,South Chilliwack,Jul,28
+2026,2121,South Chilliwack,Aug,32
 2026,2122,North Chilliwack,Jan,61
 2026,2122,North Chilliwack,Feb,48
 2026,2122,North Chilliwack,Mar,56
 2026,2122,North Chilliwack,Apr,39
 2026,2122,North Chilliwack,May,39
-2026,2122,North Chilliwack,Jun,45
-2026,2122,North Chilliwack,Jul,40
+2026,2122,North Chilliwack,Jun,46
+2026,2122,North Chilliwack,Jul,48
+2026,2122,North Chilliwack,Aug,27
 2026,2131,Central Abbotsford,Jan,31
 2026,2131,Central Abbotsford,Feb,31
 2026,2131,Central Abbotsford,Mar,40
 2026,2131,Central Abbotsford,Apr,41
 2026,2131,Central Abbotsford,May,30
 2026,2131,Central Abbotsford,Jun,33
-2026,2131,Central Abbotsford,Jul,23
+2026,2131,Central Abbotsford,Jul,24
+2026,2131,Central Abbotsford,Aug,24
 2026,2132,East Abbotsford,Jan,17
 2026,2132,East Abbotsford,Feb,22
 2026,2132,East Abbotsford,Mar,15
 2026,2132,East Abbotsford,Apr,17
 2026,2132,East Abbotsford,May,15
 2026,2132,East Abbotsford,Jun,18
-2026,2132,East Abbotsford,Jul,17
+2026,2132,East Abbotsford,Jul,19
+2026,2132,East Abbotsford,Aug,14
 2026,2133,West Abbotsford,Jan,47
 2026,2133,West Abbotsford,Feb,50
 2026,2133,West Abbotsford,Mar,54
 2026,2133,West Abbotsford,Apr,43
 2026,2133,West Abbotsford,May,43
-2026,2133,West Abbotsford,Jun,30
-2026,2133,West Abbotsford,Jul,43
+2026,2133,West Abbotsford,Jun,31
+2026,2133,West Abbotsford,Jul,50
+2026,2133,West Abbotsford,Aug,21
 2026,2134,Abbotsford Rural,Jan,13
 2026,2134,Abbotsford Rural,Feb,13
 2026,2134,Abbotsford Rural,Mar,21
 2026,2134,Abbotsford Rural,Apr,16
 2026,2134,Abbotsford Rural,May,15
 2026,2134,Abbotsford Rural,Jun,12
-2026,2134,Abbotsford Rural,Jul,10
+2026,2134,Abbotsford Rural,Jul,12
+2026,2134,Abbotsford Rural,Aug,11
 2026,2141,South Mission,Jan,17
 2026,2141,South Mission,Feb,21
 2026,2141,South Mission,Mar,29
 2026,2141,South Mission,Apr,16
 2026,2141,South Mission,May,26
-2026,2141,South Mission,Jun,15
-2026,2141,South Mission,Jul,26
+2026,2141,South Mission,Jun,16
+2026,2141,South Mission,Jul,29
+2026,2141,South Mission,Aug,17
 2026,2142,North Mission,Jan,11
 2026,2142,North Mission,Feb,21
 2026,2142,North Mission,Mar,12
 2026,2142,North Mission,Apr,6
 2026,2142,North Mission,May,12
 2026,2142,North Mission,Jun,17
-2026,2142,North Mission,Jul,5
+2026,2142,North Mission,Jul,6
+2026,2142,North Mission,Aug,2
 2026,2150,Agassiz/Harrison,Jan,12
 2026,2150,Agassiz/Harrison,Feb,12
 2026,2150,Agassiz/Harrison,Mar,20
@@ -50847,13 +50898,15 @@ year,chsa_code,chsa_name,month,deaths
 2026,2150,Agassiz/Harrison,May,8
 2026,2150,Agassiz/Harrison,Jun,10
 2026,2150,Agassiz/Harrison,Jul,7
+2026,2150,Agassiz/Harrison,Aug,7
 2026,2211,New Westminster - East,Jan,30
 2026,2211,New Westminster - East,Feb,24
 2026,2211,New Westminster - East,Mar,19
 2026,2211,New Westminster - East,Apr,22
 2026,2211,New Westminster - East,May,15
 2026,2211,New Westminster - East,Jun,8
-2026,2211,New Westminster - East,Jul,19
+2026,2211,New Westminster - East,Jul,20
+2026,2211,New Westminster - East,Aug,12
 2026,2212,New Westminster - Central,Jan,9
 2026,2212,New Westminster - Central,Feb,14
 2026,2212,New Westminster - Central,Mar,14
@@ -50861,27 +50914,31 @@ year,chsa_code,chsa_name,month,deaths
 2026,2212,New Westminster - Central,May,13
 2026,2212,New Westminster - Central,Jun,11
 2026,2212,New Westminster - Central,Jul,6
+2026,2212,New Westminster - Central,Aug,9
 2026,2213,New Westminster - Downtown,Jan,4
 2026,2213,New Westminster - Downtown,Feb,3
 2026,2213,New Westminster - Downtown,Mar,8
 2026,2213,New Westminster - Downtown,Apr,5
 2026,2213,New Westminster - Downtown,May,2
 2026,2213,New Westminster - Downtown,Jun,1
-2026,2213,New Westminster - Downtown,Jul,2
+2026,2213,New Westminster - Downtown,Jul,4
+2026,2213,New Westminster - Downtown,Aug,6
 2026,2214,New Westminster - West/Queensborou,Jan,11
 2026,2214,New Westminster - West/Queensborou,Feb,3
 2026,2214,New Westminster - West/Queensborou,Mar,4
 2026,2214,New Westminster - West/Queensborou,Apr,5
 2026,2214,New Westminster - West/Queensborou,May,9
 2026,2214,New Westminster - West/Queensborou,Jun,5
-2026,2214,New Westminster - West/Queensborou,Jul,5
+2026,2214,New Westminster - West/Queensborou,Jul,6
+2026,2214,New Westminster - West/Queensborou,Aug,4
 2026,2221,Burnaby Heights/Capital Hill,Jan,17
 2026,2221,Burnaby Heights/Capital Hill,Feb,22
 2026,2221,Burnaby Heights/Capital Hill,Mar,16
 2026,2221,Burnaby Heights/Capital Hill,Apr,13
 2026,2221,Burnaby Heights/Capital Hill,May,16
 2026,2221,Burnaby Heights/Capital Hill,Jun,11
-2026,2221,Burnaby Heights/Capital Hill,Jul,12
+2026,2221,Burnaby Heights/Capital Hill,Jul,14
+2026,2221,Burnaby Heights/Capital Hill,Aug,6
 2026,2222,Brentwood/Willingdon/Parkcrest,Jan,16
 2026,2222,Brentwood/Willingdon/Parkcrest,Feb,11
 2026,2222,Brentwood/Willingdon/Parkcrest,Mar,7
@@ -50889,286 +50946,327 @@ year,chsa_code,chsa_name,month,deaths
 2026,2222,Brentwood/Willingdon/Parkcrest,May,10
 2026,2222,Brentwood/Willingdon/Parkcrest,Jun,12
 2026,2222,Brentwood/Willingdon/Parkcrest,Jul,10
+2026,2222,Brentwood/Willingdon/Parkcrest,Aug,5
 2026,2223,Westridge/Sperling/Gov't Road,Jan,12
 2026,2223,Westridge/Sperling/Gov't Road,Feb,12
 2026,2223,Westridge/Sperling/Gov't Road,Mar,10
 2026,2223,Westridge/Sperling/Gov't Road,Apr,6
 2026,2223,Westridge/Sperling/Gov't Road,May,8
 2026,2223,Westridge/Sperling/Gov't Road,Jun,13
-2026,2223,Westridge/Sperling/Gov't Road,Jul,7
+2026,2223,Westridge/Sperling/Gov't Road,Jul,11
+2026,2223,Westridge/Sperling/Gov't Road,Aug,7
 2026,2224,Burnaby Mountain/Lougheed,Jan,10
 2026,2224,Burnaby Mountain/Lougheed,Feb,9
 2026,2224,Burnaby Mountain/Lougheed,Mar,10
 2026,2224,Burnaby Mountain/Lougheed,Apr,9
-2026,2224,Burnaby Mountain/Lougheed,May,8
+2026,2224,Burnaby Mountain/Lougheed,May,9
 2026,2224,Burnaby Mountain/Lougheed,Jun,7
-2026,2224,Burnaby Mountain/Lougheed,Jul,11
+2026,2224,Burnaby Mountain/Lougheed,Jul,14
+2026,2224,Burnaby Mountain/Lougheed,Aug,6
 2026,2225,Garden Village/Cascade/Douglas/Gilpin,Jan,18
 2026,2225,Garden Village/Cascade/Douglas/Gilpin,Feb,18
 2026,2225,Garden Village/Cascade/Douglas/Gilpin,Mar,22
 2026,2225,Garden Village/Cascade/Douglas/Gilpin,Apr,18
-2026,2225,Garden Village/Cascade/Douglas/Gilpin,May,22
+2026,2225,Garden Village/Cascade/Douglas/Gilpin,May,23
 2026,2225,Garden Village/Cascade/Douglas/Gilpin,Jun,21
-2026,2225,Garden Village/Cascade/Douglas/Gilpin,Jul,20
+2026,2225,Garden Village/Cascade/Douglas/Gilpin,Jul,26
+2026,2225,Garden Village/Cascade/Douglas/Gilpin,Aug,14
 2026,2226,Metrotown/Marlborough/Windsor,Jan,21
 2026,2226,Metrotown/Marlborough/Windsor,Feb,12
 2026,2226,Metrotown/Marlborough/Windsor,Mar,14
 2026,2226,Metrotown/Marlborough/Windsor,Apr,21
 2026,2226,Metrotown/Marlborough/Windsor,May,11
 2026,2226,Metrotown/Marlborough/Windsor,Jun,23
-2026,2226,Metrotown/Marlborough/Windsor,Jul,14
+2026,2226,Metrotown/Marlborough/Windsor,Jul,15
+2026,2226,Metrotown/Marlborough/Windsor,Aug,12
 2026,2227,South Slope/Big Bend,Jan,9
 2026,2227,South Slope/Big Bend,Feb,11
 2026,2227,South Slope/Big Bend,Mar,11
 2026,2227,South Slope/Big Bend,Apr,20
 2026,2227,South Slope/Big Bend,May,8
 2026,2227,South Slope/Big Bend,Jun,12
-2026,2227,South Slope/Big Bend,Jul,11
+2026,2227,South Slope/Big Bend,Jul,13
+2026,2227,South Slope/Big Bend,Aug,9
 2026,2228,Buckingham/Lakeview/Cariboo/Second S,Jan,25
 2026,2228,Buckingham/Lakeview/Cariboo/Second S,Feb,13
 2026,2228,Buckingham/Lakeview/Cariboo/Second S,Mar,22
 2026,2228,Buckingham/Lakeview/Cariboo/Second S,Apr,20
 2026,2228,Buckingham/Lakeview/Cariboo/Second S,May,16
 2026,2228,Buckingham/Lakeview/Cariboo/Second S,Jun,14
-2026,2228,Buckingham/Lakeview/Cariboo/Second S,Jul,8
+2026,2228,Buckingham/Lakeview/Cariboo/Second S,Jul,12
+2026,2228,Buckingham/Lakeview/Cariboo/Second S,Aug,12
 2026,2229,Kingsway/Edmonds,Jan,26
 2026,2229,Kingsway/Edmonds,Feb,24
 2026,2229,Kingsway/Edmonds,Mar,38
 2026,2229,Kingsway/Edmonds,Apr,23
 2026,2229,Kingsway/Edmonds,May,18
 2026,2229,Kingsway/Edmonds,Jun,25
-2026,2229,Kingsway/Edmonds,Jul,21
+2026,2229,Kingsway/Edmonds,Jul,26
+2026,2229,Kingsway/Edmonds,Aug,16
 2026,2231,Haney,Jan,40
 2026,2231,Haney,Feb,41
 2026,2231,Haney,Mar,36
 2026,2231,Haney,Apr,39
 2026,2231,Haney,May,31
 2026,2231,Haney,Jun,34
-2026,2231,Haney,Jul,21
+2026,2231,Haney,Jul,30
+2026,2231,Haney,Aug,17
 2026,2232,Pitt Meadows,Jan,11
 2026,2232,Pitt Meadows,Feb,7
 2026,2232,Pitt Meadows,Mar,10
 2026,2232,Pitt Meadows,Apr,7
 2026,2232,Pitt Meadows,May,18
 2026,2232,Pitt Meadows,Jun,6
-2026,2232,Pitt Meadows,Jul,6
+2026,2232,Pitt Meadows,Jul,9
+2026,2232,Pitt Meadows,Aug,7
 2026,2233,Maple Ridge Rural,Jan,39
 2026,2233,Maple Ridge Rural,Feb,23
 2026,2233,Maple Ridge Rural,Mar,23
 2026,2233,Maple Ridge Rural,Apr,18
 2026,2233,Maple Ridge Rural,May,29
 2026,2233,Maple Ridge Rural,Jun,27
-2026,2233,Maple Ridge Rural,Jul,19
+2026,2233,Maple Ridge Rural,Jul,23
+2026,2233,Maple Ridge Rural,Aug,25
 2026,2241,North Coquitlam,Jan,11
 2026,2241,North Coquitlam,Feb,8
 2026,2241,North Coquitlam,Mar,14
 2026,2241,North Coquitlam,Apr,12
 2026,2241,North Coquitlam,May,13
 2026,2241,North Coquitlam,Jun,10
-2026,2241,North Coquitlam,Jul,9
+2026,2241,North Coquitlam,Jul,12
+2026,2241,North Coquitlam,Aug,5
 2026,2242,Southwest Coquitlam,Jan,49
 2026,2242,Southwest Coquitlam,Feb,34
 2026,2242,Southwest Coquitlam,Mar,39
 2026,2242,Southwest Coquitlam,Apr,45
 2026,2242,Southwest Coquitlam,May,49
 2026,2242,Southwest Coquitlam,Jun,54
-2026,2242,Southwest Coquitlam,Jul,31
+2026,2242,Southwest Coquitlam,Jul,38
+2026,2242,Southwest Coquitlam,Aug,26
 2026,2243,Southeast Coquitlam,Jan,22
 2026,2243,Southeast Coquitlam,Feb,16
 2026,2243,Southeast Coquitlam,Mar,18
 2026,2243,Southeast Coquitlam,Apr,18
 2026,2243,Southeast Coquitlam,May,19
 2026,2243,Southeast Coquitlam,Jun,21
-2026,2243,Southeast Coquitlam,Jul,11
+2026,2243,Southeast Coquitlam,Jul,14
+2026,2243,Southeast Coquitlam,Aug,15
 2026,2244,Port Coquitlam,Jan,44
 2026,2244,Port Coquitlam,Feb,31
 2026,2244,Port Coquitlam,Mar,37
 2026,2244,Port Coquitlam,Apr,32
 2026,2244,Port Coquitlam,May,44
 2026,2244,Port Coquitlam,Jun,37
-2026,2244,Port Coquitlam,Jul,25
+2026,2244,Port Coquitlam,Jul,28
+2026,2244,Port Coquitlam,Aug,22
 2026,2245,Port Moody South,Jan,5
 2026,2245,Port Moody South,Feb,6
 2026,2245,Port Moody South,Mar,6
 2026,2245,Port Moody South,Apr,10
 2026,2245,Port Moody South,May,11
-2026,2245,Port Moody South,Jun,9
-2026,2245,Port Moody South,Jul,5
+2026,2245,Port Moody South,Jun,10
+2026,2245,Port Moody South,Jul,6
+2026,2245,Port Moody South,Aug,4
 2026,2246,Port Moody North/Anmore/Belcarra,Jan,13
 2026,2246,Port Moody North/Anmore/Belcarra,Feb,6
 2026,2246,Port Moody North/Anmore/Belcarra,Mar,7
 2026,2246,Port Moody North/Anmore/Belcarra,Apr,8
 2026,2246,Port Moody North/Anmore/Belcarra,May,8
 2026,2246,Port Moody North/Anmore/Belcarra,Jun,7
-2026,2246,Port Moody North/Anmore/Belcarra,Jul,6
+2026,2246,Port Moody North/Anmore/Belcarra,Jul,9
+2026,2246,Port Moody North/Anmore/Belcarra,Aug,6
 2026,2311,City of Langley,Jan,22
 2026,2311,City of Langley,Feb,24
 2026,2311,City of Langley,Mar,35
 2026,2311,City of Langley,Apr,29
 2026,2311,City of Langley,May,25
 2026,2311,City of Langley,Jun,24
-2026,2311,City of Langley,Jul,28
+2026,2311,City of Langley,Jul,32
+2026,2311,City of Langley,Aug,20
 2026,2312,Walnut Grove/Fort Langley,Jan,20
 2026,2312,Walnut Grove/Fort Langley,Feb,22
 2026,2312,Walnut Grove/Fort Langley,Mar,15
 2026,2312,Walnut Grove/Fort Langley,Apr,19
 2026,2312,Walnut Grove/Fort Langley,May,16
 2026,2312,Walnut Grove/Fort Langley,Jun,16
-2026,2312,Walnut Grove/Fort Langley,Jul,17
+2026,2312,Walnut Grove/Fort Langley,Jul,18
+2026,2312,Walnut Grove/Fort Langley,Aug,13
 2026,2313,Willoughby,Jan,9
 2026,2313,Willoughby,Feb,18
-2026,2313,Willoughby,Mar,15
+2026,2313,Willoughby,Mar,16
 2026,2313,Willoughby,Apr,13
 2026,2313,Willoughby,May,13
 2026,2313,Willoughby,Jun,8
-2026,2313,Willoughby,Jul,10
+2026,2313,Willoughby,Jul,11
+2026,2313,Willoughby,Aug,14
 2026,2314,Brookswood/Murrayville,Jan,25
 2026,2314,Brookswood/Murrayville,Feb,14
 2026,2314,Brookswood/Murrayville,Mar,21
 2026,2314,Brookswood/Murrayville,Apr,20
 2026,2314,Brookswood/Murrayville,May,23
 2026,2314,Brookswood/Murrayville,Jun,28
-2026,2314,Brookswood/Murrayville,Jul,20
+2026,2314,Brookswood/Murrayville,Jul,24
+2026,2314,Brookswood/Murrayville,Aug,21
 2026,2315,Aldergrove/Otter,Jan,9
 2026,2315,Aldergrove/Otter,Feb,11
 2026,2315,Aldergrove/Otter,Mar,15
 2026,2315,Aldergrove/Otter,Apr,10
 2026,2315,Aldergrove/Otter,May,11
 2026,2315,Aldergrove/Otter,Jun,6
-2026,2315,Aldergrove/Otter,Jul,10
+2026,2315,Aldergrove/Otter,Jul,13
+2026,2315,Aldergrove/Otter,Aug,4
 2026,2316,North Langley Township,Jan,13
 2026,2316,North Langley Township,Feb,5
 2026,2316,North Langley Township,Mar,15
 2026,2316,North Langley Township,Apr,11
 2026,2316,North Langley Township,May,9
-2026,2316,North Langley Township,Jun,10
+2026,2316,North Langley Township,Jun,11
 2026,2316,North Langley Township,Jul,9
+2026,2316,North Langley Township,Aug,12
 2026,2317,South Langley Township,Jan,6
 2026,2317,South Langley Township,Feb,3
 2026,2317,South Langley Township,Mar,11
 2026,2317,South Langley Township,Apr,8
 2026,2317,South Langley Township,May,6
 2026,2317,South Langley Township,Jun,5
-2026,2317,South Langley Township,Jul,3
+2026,2317,South Langley Township,Jul,7
+2026,2317,South Langley Township,Aug,6
 2026,2321,North Delta,Jan,25
 2026,2321,North Delta,Feb,25
-2026,2321,North Delta,Mar,21
+2026,2321,North Delta,Mar,22
 2026,2321,North Delta,Apr,22
 2026,2321,North Delta,May,20
 2026,2321,North Delta,Jun,24
-2026,2321,North Delta,Jul,15
+2026,2321,North Delta,Jul,17
+2026,2321,North Delta,Aug,15
 2026,2322,Ladner,Jan,26
 2026,2322,Ladner,Feb,13
 2026,2322,Ladner,Mar,16
 2026,2322,Ladner,Apr,22
 2026,2322,Ladner,May,23
 2026,2322,Ladner,Jun,10
-2026,2322,Ladner,Jul,21
+2026,2322,Ladner,Jul,29
+2026,2322,Ladner,Aug,28
 2026,2323,Tsawwassen,Jan,18
 2026,2323,Tsawwassen,Feb,17
 2026,2323,Tsawwassen,Mar,16
 2026,2323,Tsawwassen,Apr,13
 2026,2323,Tsawwassen,May,17
 2026,2323,Tsawwassen,Jun,19
-2026,2323,Tsawwassen,Jul,11
+2026,2323,Tsawwassen,Jul,13
+2026,2323,Tsawwassen,Aug,14
 2026,2331,Whalley,Jan,54
 2026,2331,Whalley,Feb,44
-2026,2331,Whalley,Mar,50
-2026,2331,Whalley,Apr,36
+2026,2331,Whalley,Mar,51
+2026,2331,Whalley,Apr,37
 2026,2331,Whalley,May,34
-2026,2331,Whalley,Jun,40
-2026,2331,Whalley,Jul,34
+2026,2331,Whalley,Jun,43
+2026,2331,Whalley,Jul,41
+2026,2331,Whalley,Aug,27
 2026,2332,North Surrey,Jan,21
 2026,2332,North Surrey,Feb,21
 2026,2332,North Surrey,Mar,20
 2026,2332,North Surrey,Apr,17
 2026,2332,North Surrey,May,18
 2026,2332,North Surrey,Jun,18
-2026,2332,North Surrey,Jul,18
+2026,2332,North Surrey,Jul,19
+2026,2332,North Surrey,Aug,14
 2026,2333,Cloverdale,Jan,49
 2026,2333,Cloverdale,Feb,36
 2026,2333,Cloverdale,Mar,34
-2026,2333,Cloverdale,Apr,30
+2026,2333,Cloverdale,Apr,29
 2026,2333,Cloverdale,May,39
 2026,2333,Cloverdale,Jun,28
-2026,2333,Cloverdale,Jul,33
+2026,2333,Cloverdale,Jul,39
+2026,2333,Cloverdale,Aug,32
 2026,2334,Panorama,Jan,29
 2026,2334,Panorama,Feb,19
 2026,2334,Panorama,Mar,25
 2026,2334,Panorama,Apr,26
 2026,2334,Panorama,May,14
 2026,2334,Panorama,Jun,26
-2026,2334,Panorama,Jul,17
+2026,2334,Panorama,Jul,19
+2026,2334,Panorama,Aug,8
 2026,2335,East Newton,Jan,33
 2026,2335,East Newton,Feb,33
 2026,2335,East Newton,Mar,27
-2026,2335,East Newton,Apr,32
+2026,2335,East Newton,Apr,33
 2026,2335,East Newton,May,31
 2026,2335,East Newton,Jun,30
-2026,2335,East Newton,Jul,30
+2026,2335,East Newton,Jul,33
+2026,2335,East Newton,Aug,18
 2026,2336,Fleetwood,Jan,46
 2026,2336,Fleetwood,Feb,39
 2026,2336,Fleetwood,Mar,34
 2026,2336,Fleetwood,Apr,31
 2026,2336,Fleetwood,May,31
 2026,2336,Fleetwood,Jun,28
-2026,2336,Fleetwood,Jul,24
+2026,2336,Fleetwood,Jul,31
+2026,2336,Fleetwood,Aug,23
 2026,2337,Guildford,Jan,35
 2026,2337,Guildford,Feb,26
 2026,2337,Guildford,Mar,24
 2026,2337,Guildford,Apr,33
 2026,2337,Guildford,May,24
 2026,2337,Guildford,Jun,31
-2026,2337,Guildford,Jul,25
+2026,2337,Guildford,Jul,31
+2026,2337,Guildford,Aug,23
 2026,2338,West Newton,Jan,16
 2026,2338,West Newton,Feb,21
 2026,2338,West Newton,Mar,24
 2026,2338,West Newton,Apr,23
 2026,2338,West Newton,May,19
 2026,2338,West Newton,Jun,14
-2026,2338,West Newton,Jul,14
+2026,2338,West Newton,Jul,17
+2026,2338,West Newton,Aug,12
 2026,2341,South Surrey West,Jan,64
 2026,2341,South Surrey West,Feb,48
-2026,2341,South Surrey West,Mar,51
+2026,2341,South Surrey West,Mar,52
 2026,2341,South Surrey West,Apr,47
 2026,2341,South Surrey West,May,53
 2026,2341,South Surrey West,Jun,36
-2026,2341,South Surrey West,Jul,40
+2026,2341,South Surrey West,Jul,46
+2026,2341,South Surrey West,Aug,44
 2026,2342,White Rock,Jan,34
 2026,2342,White Rock,Feb,23
 2026,2342,White Rock,Mar,25
 2026,2342,White Rock,Apr,27
 2026,2342,White Rock,May,36
 2026,2342,White Rock,Jun,34
-2026,2342,White Rock,Jul,15
+2026,2342,White Rock,Jul,21
+2026,2342,White Rock,Aug,19
 2026,2343,South Surrey East,Jan,13
 2026,2343,South Surrey East,Feb,18
 2026,2343,South Surrey East,Mar,15
-2026,2343,South Surrey East,Apr,18
+2026,2343,South Surrey East,Apr,19
 2026,2343,South Surrey East,May,17
 2026,2343,South Surrey East,Jun,17
-2026,2343,South Surrey East,Jul,17
+2026,2343,South Surrey East,Jul,19
+2026,2343,South Surrey East,Aug,14
 2026,3111,Richmond City Centre,Jan,29
 2026,3111,Richmond City Centre,Feb,34
 2026,3111,Richmond City Centre,Mar,34
 2026,3111,Richmond City Centre,Apr,22
 2026,3111,Richmond City Centre,May,32
 2026,3111,Richmond City Centre,Jun,25
-2026,3111,Richmond City Centre,Jul,23
+2026,3111,Richmond City Centre,Jul,27
+2026,3111,Richmond City Centre,Aug,28
 2026,3112,Blundell,Jan,10
 2026,3112,Blundell,Feb,7
 2026,3112,Blundell,Mar,7
 2026,3112,Blundell,Apr,6
 2026,3112,Blundell,May,8
 2026,3112,Blundell,Jun,7
-2026,3112,Blundell,Jul,10
+2026,3112,Blundell,Jul,11
+2026,3112,Blundell,Aug,8
 2026,3113,Broadmoor,Jan,22
 2026,3113,Broadmoor,Feb,9
 2026,3113,Broadmoor,Mar,15
 2026,3113,Broadmoor,Apr,13
 2026,3113,Broadmoor,May,9
-2026,3113,Broadmoor,Jun,11
-2026,3113,Broadmoor,Jul,9
+2026,3113,Broadmoor,Jun,12
+2026,3113,Broadmoor,Jul,13
+2026,3113,Broadmoor,Aug,17
 2026,3114,Thompson/Seafair,Jan,19
 2026,3114,Thompson/Seafair,Feb,16
 2026,3114,Thompson/Seafair,Mar,15
@@ -51176,223 +51274,255 @@ year,chsa_code,chsa_name,month,deaths
 2026,3114,Thompson/Seafair,May,19
 2026,3114,Thompson/Seafair,Jun,11
 2026,3114,Thompson/Seafair,Jul,14
+2026,3114,Thompson/Seafair,Aug,15
 2026,3115,Steveston,Jan,15
 2026,3115,Steveston,Feb,21
 2026,3115,Steveston,Mar,16
 2026,3115,Steveston,Apr,11
 2026,3115,Steveston,May,9
 2026,3115,Steveston,Jun,14
-2026,3115,Steveston,Jul,12
+2026,3115,Steveston,Jul,13
+2026,3115,Steveston,Aug,12
 2026,3116,East and West Cambie/Bridgeport,Jan,18
 2026,3116,East and West Cambie/Bridgeport,Feb,6
 2026,3116,East and West Cambie/Bridgeport,Mar,12
 2026,3116,East and West Cambie/Bridgeport,Apr,13
 2026,3116,East and West Cambie/Bridgeport,May,12
-2026,3116,East and West Cambie/Bridgeport,Jun,11
-2026,3116,East and West Cambie/Bridgeport,Jul,14
+2026,3116,East and West Cambie/Bridgeport,Jun,12
+2026,3116,East and West Cambie/Bridgeport,Jul,15
+2026,3116,East and West Cambie/Bridgeport,Aug,8
 2026,3117,Gilmore/Shellmont/East/Hamilton,Jan,13
 2026,3117,Gilmore/Shellmont/East/Hamilton,Feb,6
 2026,3117,Gilmore/Shellmont/East/Hamilton,Mar,14
 2026,3117,Gilmore/Shellmont/East/Hamilton,Apr,13
 2026,3117,Gilmore/Shellmont/East/Hamilton,May,15
 2026,3117,Gilmore/Shellmont/East/Hamilton,Jun,12
-2026,3117,Gilmore/Shellmont/East/Hamilton,Jul,8
+2026,3117,Gilmore/Shellmont/East/Hamilton,Jul,11
+2026,3117,Gilmore/Shellmont/East/Hamilton,Aug,9
 2026,3211,Downtown Vancouver,Jan,20
 2026,3211,Downtown Vancouver,Feb,19
 2026,3211,Downtown Vancouver,Mar,18
 2026,3211,Downtown Vancouver,Apr,20
 2026,3211,Downtown Vancouver,May,32
 2026,3211,Downtown Vancouver,Jun,7
-2026,3211,Downtown Vancouver,Jul,12
+2026,3211,Downtown Vancouver,Jul,14
+2026,3211,Downtown Vancouver,Aug,16
 2026,3212,West End,Jan,28
 2026,3212,West End,Feb,28
 2026,3212,West End,Mar,31
-2026,3212,West End,Apr,21
+2026,3212,West End,Apr,23
 2026,3212,West End,May,18
-2026,3212,West End,Jun,39
-2026,3212,West End,Jul,17
+2026,3212,West End,Jun,40
+2026,3212,West End,Jul,23
+2026,3212,West End,Aug,22
 2026,3213,Fairview,Jan,22
 2026,3213,Fairview,Feb,26
 2026,3213,Fairview,Mar,16
 2026,3213,Fairview,Apr,24
 2026,3213,Fairview,May,26
-2026,3213,Fairview,Jun,19
-2026,3213,Fairview,Jul,17
+2026,3213,Fairview,Jun,21
+2026,3213,Fairview,Jul,19
+2026,3213,Fairview,Aug,12
 2026,3221,Downtown Eastside,Jan,27
 2026,3221,Downtown Eastside,Feb,30
 2026,3221,Downtown Eastside,Mar,45
-2026,3221,Downtown Eastside,Apr,39
-2026,3221,Downtown Eastside,May,24
-2026,3221,Downtown Eastside,Jun,27
-2026,3221,Downtown Eastside,Jul,13
+2026,3221,Downtown Eastside,Apr,41
+2026,3221,Downtown Eastside,May,27
+2026,3221,Downtown Eastside,Jun,32
+2026,3221,Downtown Eastside,Jul,22
+2026,3221,Downtown Eastside,Aug,13
 2026,3222,Northeast False Creek,Jan,5
 2026,3222,Northeast False Creek,Feb,5
 2026,3222,Northeast False Creek,Mar,1
 2026,3222,Northeast False Creek,Apr,7
 2026,3222,Northeast False Creek,May,5
 2026,3222,Northeast False Creek,Jun,1
-2026,3222,Northeast False Creek,Jul,4
+2026,3222,Northeast False Creek,Jul,5
+2026,3222,Northeast False Creek,Aug,3
 2026,3223,Grandview-Woodland,Jan,15
 2026,3223,Grandview-Woodland,Feb,19
 2026,3223,Grandview-Woodland,Mar,14
 2026,3223,Grandview-Woodland,Apr,15
 2026,3223,Grandview-Woodland,May,17
-2026,3223,Grandview-Woodland,Jun,8
-2026,3223,Grandview-Woodland,Jul,5
+2026,3223,Grandview-Woodland,Jun,9
+2026,3223,Grandview-Woodland,Jul,9
+2026,3223,Grandview-Woodland,Aug,8
 2026,3231,Cedar Cottage,Jan,12
 2026,3231,Cedar Cottage,Feb,10
 2026,3231,Cedar Cottage,Mar,18
 2026,3231,Cedar Cottage,Apr,6
-2026,3231,Cedar Cottage,May,9
+2026,3231,Cedar Cottage,May,10
 2026,3231,Cedar Cottage,Jun,9
-2026,3231,Cedar Cottage,Jul,4
+2026,3231,Cedar Cottage,Jul,5
+2026,3231,Cedar Cottage,Aug,9
 2026,3232,Hastings-Sunrise,Jan,36
 2026,3232,Hastings-Sunrise,Feb,23
 2026,3232,Hastings-Sunrise,Mar,29
 2026,3232,Hastings-Sunrise,Apr,18
 2026,3232,Hastings-Sunrise,May,17
 2026,3232,Hastings-Sunrise,Jun,19
-2026,3232,Hastings-Sunrise,Jul,14
+2026,3232,Hastings-Sunrise,Jul,20
+2026,3232,Hastings-Sunrise,Aug,9
 2026,3233,Renfrew-Collingwood,Jan,27
 2026,3233,Renfrew-Collingwood,Feb,24
 2026,3233,Renfrew-Collingwood,Mar,28
 2026,3233,Renfrew-Collingwood,Apr,26
 2026,3233,Renfrew-Collingwood,May,26
 2026,3233,Renfrew-Collingwood,Jun,16
-2026,3233,Renfrew-Collingwood,Jul,16
+2026,3233,Renfrew-Collingwood,Jul,21
+2026,3233,Renfrew-Collingwood,Aug,13
 2026,3241,Shaughnessy/Arbutus Ridge/Kerrisdale,Jan,26
 2026,3241,Shaughnessy/Arbutus Ridge/Kerrisdale,Feb,29
 2026,3241,Shaughnessy/Arbutus Ridge/Kerrisdale,Mar,27
 2026,3241,Shaughnessy/Arbutus Ridge/Kerrisdale,Apr,20
 2026,3241,Shaughnessy/Arbutus Ridge/Kerrisdale,May,39
 2026,3241,Shaughnessy/Arbutus Ridge/Kerrisdale,Jun,32
-2026,3241,Shaughnessy/Arbutus Ridge/Kerrisdale,Jul,18
+2026,3241,Shaughnessy/Arbutus Ridge/Kerrisdale,Jul,22
+2026,3241,Shaughnessy/Arbutus Ridge/Kerrisdale,Aug,20
 2026,3242,West Point Grey/Dunbar-Southlands,Jan,16
 2026,3242,West Point Grey/Dunbar-Southlands,Feb,22
 2026,3242,West Point Grey/Dunbar-Southlands,Mar,18
 2026,3242,West Point Grey/Dunbar-Southlands,Apr,17
 2026,3242,West Point Grey/Dunbar-Southlands,May,16
 2026,3242,West Point Grey/Dunbar-Southlands,Jun,20
-2026,3242,West Point Grey/Dunbar-Southlands,Jul,9
+2026,3242,West Point Grey/Dunbar-Southlands,Jul,10
+2026,3242,West Point Grey/Dunbar-Southlands,Aug,9
 2026,3243,University of British Columbia,Jan,12
 2026,3243,University of British Columbia,Feb,6
 2026,3243,University of British Columbia,Mar,2
 2026,3243,University of British Columbia,Apr,4
 2026,3243,University of British Columbia,May,7
 2026,3243,University of British Columbia,Jun,9
-2026,3243,University of British Columbia,Jul,4
+2026,3243,University of British Columbia,Jul,5
+2026,3243,University of British Columbia,Aug,4
 2026,3244,Kitsilano,Jan,15
 2026,3244,Kitsilano,Feb,17
 2026,3244,Kitsilano,Mar,21
 2026,3244,Kitsilano,Apr,20
 2026,3244,Kitsilano,May,24
 2026,3244,Kitsilano,Jun,17
-2026,3244,Kitsilano,Jul,8
+2026,3244,Kitsilano,Jul,13
+2026,3244,Kitsilano,Aug,15
 2026,3251,Kensington,Jan,9
 2026,3251,Kensington,Feb,14
 2026,3251,Kensington,Mar,19
 2026,3251,Kensington,Apr,15
 2026,3251,Kensington,May,9
 2026,3251,Kensington,Jun,14
-2026,3251,Kensington,Jul,14
+2026,3251,Kensington,Jul,16
+2026,3251,Kensington,Aug,12
 2026,3252,Mount Pleasant,Jan,17
 2026,3252,Mount Pleasant,Feb,11
 2026,3252,Mount Pleasant,Mar,22
 2026,3252,Mount Pleasant,Apr,13
 2026,3252,Mount Pleasant,May,9
 2026,3252,Mount Pleasant,Jun,9
-2026,3252,Mount Pleasant,Jul,10
+2026,3252,Mount Pleasant,Jul,12
+2026,3252,Mount Pleasant,Aug,4
 2026,3253,South Cambie/Riley Park,Jan,24
 2026,3253,South Cambie/Riley Park,Feb,11
 2026,3253,South Cambie/Riley Park,Mar,18
 2026,3253,South Cambie/Riley Park,Apr,12
 2026,3253,South Cambie/Riley Park,May,20
 2026,3253,South Cambie/Riley Park,Jun,15
-2026,3253,South Cambie/Riley Park,Jul,16
+2026,3253,South Cambie/Riley Park,Jul,20
+2026,3253,South Cambie/Riley Park,Aug,18
 2026,3261,Killarney,Jan,24
 2026,3261,Killarney,Feb,23
 2026,3261,Killarney,Mar,20
 2026,3261,Killarney,Apr,14
 2026,3261,Killarney,May,25
-2026,3261,Killarney,Jun,21
-2026,3261,Killarney,Jul,12
+2026,3261,Killarney,Jun,22
+2026,3261,Killarney,Jul,13
+2026,3261,Killarney,Aug,9
 2026,3262,Oakridge/Marpole,Jan,26
 2026,3262,Oakridge/Marpole,Feb,20
 2026,3262,Oakridge/Marpole,Mar,21
 2026,3262,Oakridge/Marpole,Apr,25
 2026,3262,Oakridge/Marpole,May,27
 2026,3262,Oakridge/Marpole,Jun,26
-2026,3262,Oakridge/Marpole,Jul,14
+2026,3262,Oakridge/Marpole,Jul,20
+2026,3262,Oakridge/Marpole,Aug,15
 2026,3263,Sunset,Jan,13
 2026,3263,Sunset,Feb,11
 2026,3263,Sunset,Mar,19
 2026,3263,Sunset,Apr,18
 2026,3263,Sunset,May,20
 2026,3263,Sunset,Jun,12
-2026,3263,Sunset,Jul,12
+2026,3263,Sunset,Jul,17
+2026,3263,Sunset,Aug,7
 2026,3264,Victoria-Fraserview,Jan,21
 2026,3264,Victoria-Fraserview,Feb,21
-2026,3264,Victoria-Fraserview,Mar,20
-2026,3264,Victoria-Fraserview,Apr,15
+2026,3264,Victoria-Fraserview,Mar,21
+2026,3264,Victoria-Fraserview,Apr,16
 2026,3264,Victoria-Fraserview,May,19
 2026,3264,Victoria-Fraserview,Jun,16
-2026,3264,Victoria-Fraserview,Jul,12
+2026,3264,Victoria-Fraserview,Jul,14
+2026,3264,Victoria-Fraserview,Aug,11
 2026,3311,North Vancouver City - East,Jan,14
 2026,3311,North Vancouver City - East,Feb,21
 2026,3311,North Vancouver City - East,Mar,9
 2026,3311,North Vancouver City - East,Apr,9
 2026,3311,North Vancouver City - East,May,13
 2026,3311,North Vancouver City - East,Jun,6
-2026,3311,North Vancouver City - East,Jul,5
+2026,3311,North Vancouver City - East,Jul,8
+2026,3311,North Vancouver City - East,Aug,8
 2026,3312,North Vancouver City - West,Jan,18
 2026,3312,North Vancouver City - West,Feb,30
 2026,3312,North Vancouver City - West,Mar,17
 2026,3312,North Vancouver City - West,Apr,20
 2026,3312,North Vancouver City - West,May,17
 2026,3312,North Vancouver City - West,Jun,19
-2026,3312,North Vancouver City - West,Jul,12
+2026,3312,North Vancouver City - West,Jul,15
+2026,3312,North Vancouver City - West,Aug,12
 2026,3313,North Vancouver DM - Central,Jan,6
 2026,3313,North Vancouver DM - Central,Feb,19
 2026,3313,North Vancouver DM - Central,Mar,16
 2026,3313,North Vancouver DM - Central,Apr,20
 2026,3313,North Vancouver DM - Central,May,15
-2026,3313,North Vancouver DM - Central,Jun,14
-2026,3313,North Vancouver DM - Central,Jul,19
+2026,3313,North Vancouver DM - Central,Jun,15
+2026,3313,North Vancouver DM - Central,Jul,20
+2026,3313,North Vancouver DM - Central,Aug,14
 2026,3314,North Vancouver DM - East,Jan,18
 2026,3314,North Vancouver DM - East,Feb,21
 2026,3314,North Vancouver DM - East,Mar,18
 2026,3314,North Vancouver DM - East,Apr,14
 2026,3314,North Vancouver DM - East,May,17
 2026,3314,North Vancouver DM - East,Jun,16
-2026,3314,North Vancouver DM - East,Jul,17
+2026,3314,North Vancouver DM - East,Jul,18
+2026,3314,North Vancouver DM - East,Aug,12
 2026,3315,North Vancouver DM - West,Jan,15
 2026,3315,North Vancouver DM - West,Feb,13
 2026,3315,North Vancouver DM - West,Mar,20
 2026,3315,North Vancouver DM - West,Apr,17
 2026,3315,North Vancouver DM - West,May,16
 2026,3315,North Vancouver DM - West,Jun,18
-2026,3315,North Vancouver DM - West,Jul,7
+2026,3315,North Vancouver DM - West,Jul,10
+2026,3315,North Vancouver DM - West,Aug,8
 2026,3321,West Vancouver - Lower,Jan,32
 2026,3321,West Vancouver - Lower,Feb,33
 2026,3321,West Vancouver - Lower,Mar,21
 2026,3321,West Vancouver - Lower,Apr,25
 2026,3321,West Vancouver - Lower,May,29
 2026,3321,West Vancouver - Lower,Jun,22
-2026,3321,West Vancouver - Lower,Jul,28
+2026,3321,West Vancouver - Lower,Jul,35
+2026,3321,West Vancouver - Lower,Aug,13
 2026,3322,West Vancouver - Upper,Jan,16
 2026,3322,West Vancouver - Upper,Feb,10
 2026,3322,West Vancouver - Upper,Mar,10
 2026,3322,West Vancouver - Upper,Apr,15
 2026,3322,West Vancouver - Upper,May,4
 2026,3322,West Vancouver - Upper,Jun,14
-2026,3322,West Vancouver - Upper,Jul,9
+2026,3322,West Vancouver - Upper,Jul,11
+2026,3322,West Vancouver - Upper,Aug,6
 2026,3323,Bowen Island/Lions Bay,Jan,3
 2026,3323,Bowen Island/Lions Bay,Feb,2
 2026,3323,Bowen Island/Lions Bay,Mar,1
 2026,3323,Bowen Island/Lions Bay,Apr,5
 2026,3323,Bowen Island/Lions Bay,May,2
 2026,3323,Bowen Island/Lions Bay,Jun,3
-2026,3323,Bowen Island/Lions Bay,Jul,5
+2026,3323,Bowen Island/Lions Bay,Jul,8
+2026,3323,Bowen Island/Lions Bay,Aug,3
 2026,3331,Gibsons,Jan,7
 2026,3331,Gibsons,Feb,13
 2026,3331,Gibsons,Mar,8
@@ -51400,13 +51530,15 @@ year,chsa_code,chsa_name,month,deaths
 2026,3331,Gibsons,May,11
 2026,3331,Gibsons,Jun,9
 2026,3331,Gibsons,Jul,3
+2026,3331,Gibsons,Aug,8
 2026,3332,Sechelt,Jan,18
 2026,3332,Sechelt,Feb,16
 2026,3332,Sechelt,Mar,15
 2026,3332,Sechelt,Apr,13
 2026,3332,Sechelt,May,6
 2026,3332,Sechelt,Jun,9
-2026,3332,Sechelt,Jul,17
+2026,3332,Sechelt,Jul,21
+2026,3332,Sechelt,Aug,6
 2026,3333,Sunshine Coast Rural,Jan,10
 2026,3333,Sunshine Coast Rural,Feb,14
 2026,3333,Sunshine Coast Rural,Mar,6
@@ -51414,6 +51546,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,3333,Sunshine Coast Rural,May,13
 2026,3333,Sunshine Coast Rural,Jun,8
 2026,3333,Sunshine Coast Rural,Jul,10
+2026,3333,Sunshine Coast Rural,Aug,6
 2026,3341,Powell River City,Jan,17
 2026,3341,Powell River City,Feb,14
 2026,3341,Powell River City,Mar,21
@@ -51421,6 +51554,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,3341,Powell River City,May,12
 2026,3341,Powell River City,Jun,15
 2026,3341,Powell River City,Jul,14
+2026,3341,Powell River City,Aug,6
 2026,3342,qathet Rural,Jan,7
 2026,3342,qathet Rural,Feb,4
 2026,3342,qathet Rural,Mar,6
@@ -51428,13 +51562,15 @@ year,chsa_code,chsa_name,month,deaths
 2026,3342,qathet Rural,May,6
 2026,3342,qathet Rural,Jun,9
 2026,3342,qathet Rural,Jul,4
+2026,3342,qathet Rural,Aug,7
 2026,3351,Squamish,Jan,10
 2026,3351,Squamish,Feb,10
 2026,3351,Squamish,Mar,8
 2026,3351,Squamish,Apr,16
 2026,3351,Squamish,May,8
 2026,3351,Squamish,Jun,9
-2026,3351,Squamish,Jul,12
+2026,3351,Squamish,Jul,13
+2026,3351,Squamish,Aug,6
 2026,3352,Whistler,Jan,2
 2026,3352,Whistler,Feb,0
 2026,3352,Whistler,Mar,4
@@ -51442,6 +51578,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,3352,Whistler,May,0
 2026,3352,Whistler,Jun,1
 2026,3352,Whistler,Jul,1
+2026,3352,Whistler,Aug,0
 2026,3353,Pemberton,Jan,4
 2026,3353,Pemberton,Feb,5
 2026,3353,Pemberton,Mar,3
@@ -51449,6 +51586,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,3353,Pemberton,May,3
 2026,3353,Pemberton,Jun,4
 2026,3353,Pemberton,Jul,1
+2026,3353,Pemberton,Aug,1
 2026,3360,Bella Coola Valley,Jan,2
 2026,3360,Bella Coola Valley,Feb,1
 2026,3360,Bella Coola Valley,Mar,3
@@ -51456,6 +51594,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,3360,Bella Coola Valley,May,2
 2026,3360,Bella Coola Valley,Jun,1
 2026,3360,Bella Coola Valley,Jul,3
+2026,3360,Bella Coola Valley,Aug,2
 2026,3370,Central Coast,Jan,0
 2026,3370,Central Coast,Feb,1
 2026,3370,Central Coast,Mar,2
@@ -51463,55 +51602,63 @@ year,chsa_code,chsa_name,month,deaths
 2026,3370,Central Coast,May,1
 2026,3370,Central Coast,Jun,0
 2026,3370,Central Coast,Jul,0
+2026,3370,Central Coast,Aug,1
 2026,4111,Downtown Victoria/Vic West,Jan,41
 2026,4111,Downtown Victoria/Vic West,Feb,47
 2026,4111,Downtown Victoria/Vic West,Mar,42
-2026,4111,Downtown Victoria/Vic West,Apr,34
-2026,4111,Downtown Victoria/Vic West,May,32
-2026,4111,Downtown Victoria/Vic West,Jun,30
-2026,4111,Downtown Victoria/Vic West,Jul,30
+2026,4111,Downtown Victoria/Vic West,Apr,35
+2026,4111,Downtown Victoria/Vic West,May,33
+2026,4111,Downtown Victoria/Vic West,Jun,31
+2026,4111,Downtown Victoria/Vic West,Jul,38
+2026,4111,Downtown Victoria/Vic West,Aug,31
 2026,4112,James Bay/Fairfield,Jan,44
 2026,4112,James Bay/Fairfield,Feb,49
 2026,4112,James Bay/Fairfield,Mar,43
 2026,4112,James Bay/Fairfield,Apr,42
 2026,4112,James Bay/Fairfield,May,37
 2026,4112,James Bay/Fairfield,Jun,42
-2026,4112,James Bay/Fairfield,Jul,37
+2026,4112,James Bay/Fairfield,Jul,40
+2026,4112,James Bay/Fairfield,Aug,34
 2026,4113,Oaklands/Fernwood,Jan,22
 2026,4113,Oaklands/Fernwood,Feb,23
 2026,4113,Oaklands/Fernwood,Mar,21
 2026,4113,Oaklands/Fernwood,Apr,17
 2026,4113,Oaklands/Fernwood,May,16
 2026,4113,Oaklands/Fernwood,Jun,20
-2026,4113,Oaklands/Fernwood,Jul,15
+2026,4113,Oaklands/Fernwood,Jul,16
+2026,4113,Oaklands/Fernwood,Aug,8
 2026,4114,Oak Bay,Jan,14
 2026,4114,Oak Bay,Feb,9
 2026,4114,Oak Bay,Mar,11
 2026,4114,Oak Bay,Apr,11
 2026,4114,Oak Bay,May,8
 2026,4114,Oak Bay,Jun,15
-2026,4114,Oak Bay,Jul,7
+2026,4114,Oak Bay,Jul,10
+2026,4114,Oak Bay,Aug,14
 2026,4115,Gordon Head/Shelbourne,Jan,30
 2026,4115,Gordon Head/Shelbourne,Feb,27
 2026,4115,Gordon Head/Shelbourne,Mar,23
 2026,4115,Gordon Head/Shelbourne,Apr,34
 2026,4115,Gordon Head/Shelbourne,May,19
 2026,4115,Gordon Head/Shelbourne,Jun,23
-2026,4115,Gordon Head/Shelbourne,Jul,20
+2026,4115,Gordon Head/Shelbourne,Jul,26
+2026,4115,Gordon Head/Shelbourne,Aug,16
 2026,4116,Quadra/Swan Lake,Jan,12
 2026,4116,Quadra/Swan Lake,Feb,18
 2026,4116,Quadra/Swan Lake,Mar,17
 2026,4116,Quadra/Swan Lake,Apr,17
 2026,4116,Quadra/Swan Lake,May,14
 2026,4116,Quadra/Swan Lake,Jun,13
-2026,4116,Quadra/Swan Lake,Jul,13
+2026,4116,Quadra/Swan Lake,Jul,16
+2026,4116,Quadra/Swan Lake,Aug,8
 2026,4117,Interurban/Tillicum,Jan,23
 2026,4117,Interurban/Tillicum,Feb,26
 2026,4117,Interurban/Tillicum,Mar,15
 2026,4117,Interurban/Tillicum,Apr,18
 2026,4117,Interurban/Tillicum,May,17
 2026,4117,Interurban/Tillicum,Jun,27
-2026,4117,Interurban/Tillicum,Jul,13
+2026,4117,Interurban/Tillicum,Jul,14
+2026,4117,Interurban/Tillicum,Aug,22
 2026,4118,View Royal,Jan,12
 2026,4118,View Royal,Feb,7
 2026,4118,View Royal,Mar,8
@@ -51519,27 +51666,31 @@ year,chsa_code,chsa_name,month,deaths
 2026,4118,View Royal,May,7
 2026,4118,View Royal,Jun,4
 2026,4118,View Royal,Jul,7
+2026,4118,View Royal,Aug,9
 2026,4119,Esquimalt,Jan,11
 2026,4119,Esquimalt,Feb,19
 2026,4119,Esquimalt,Mar,16
-2026,4119,Esquimalt,Apr,13
+2026,4119,Esquimalt,Apr,14
 2026,4119,Esquimalt,May,23
 2026,4119,Esquimalt,Jun,17
-2026,4119,Esquimalt,Jul,17
+2026,4119,Esquimalt,Jul,20
+2026,4119,Esquimalt,Aug,8
 2026,4121,Colwood,Jan,22
 2026,4121,Colwood,Feb,15
 2026,4121,Colwood,Mar,21
 2026,4121,Colwood,Apr,13
 2026,4121,Colwood,May,16
 2026,4121,Colwood,Jun,11
-2026,4121,Colwood,Jul,10
+2026,4121,Colwood,Jul,12
+2026,4121,Colwood,Aug,8
 2026,4122,Metchosin,Jan,5
 2026,4122,Metchosin,Feb,6
 2026,4122,Metchosin,Mar,7
 2026,4122,Metchosin,Apr,3
 2026,4122,Metchosin,May,3
 2026,4122,Metchosin,Jun,3
-2026,4122,Metchosin,Jul,2
+2026,4122,Metchosin,Jul,3
+2026,4122,Metchosin,Aug,2
 2026,4123,Langford North/Highlands,Jan,1
 2026,4123,Langford North/Highlands,Feb,6
 2026,4123,Langford North/Highlands,Mar,5
@@ -51547,6 +51698,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,4123,Langford North/Highlands,May,7
 2026,4123,Langford North/Highlands,Jun,4
 2026,4123,Langford North/Highlands,Jul,6
+2026,4123,Langford North/Highlands,Aug,2
 2026,4124,Sooke,Jan,20
 2026,4124,Sooke,Feb,4
 2026,4124,Sooke,Mar,15
@@ -51554,6 +51706,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,4124,Sooke,May,11
 2026,4124,Sooke,Jun,10
 2026,4124,Sooke,Jul,10
+2026,4124,Sooke,Aug,10
 2026,4125,Juan de Fuca Coast,Jan,3
 2026,4125,Juan de Fuca Coast,Feb,4
 2026,4125,Juan de Fuca Coast,Mar,0
@@ -51561,41 +51714,47 @@ year,chsa_code,chsa_name,month,deaths
 2026,4125,Juan de Fuca Coast,May,2
 2026,4125,Juan de Fuca Coast,Jun,5
 2026,4125,Juan de Fuca Coast,Jul,1
+2026,4125,Juan de Fuca Coast,Aug,0
 2026,4126,Langford South,Jan,12
 2026,4126,Langford South,Feb,20
 2026,4126,Langford South,Mar,12
 2026,4126,Langford South,Apr,7
 2026,4126,Langford South,May,21
 2026,4126,Langford South,Jun,15
-2026,4126,Langford South,Jul,8
+2026,4126,Langford South,Jul,9
+2026,4126,Langford South,Aug,17
 2026,4131,Royal Oak/Cordova Bay/Prospect,Jan,29
 2026,4131,Royal Oak/Cordova Bay/Prospect,Feb,18
 2026,4131,Royal Oak/Cordova Bay/Prospect,Mar,20
 2026,4131,Royal Oak/Cordova Bay/Prospect,Apr,23
 2026,4131,Royal Oak/Cordova Bay/Prospect,May,23
 2026,4131,Royal Oak/Cordova Bay/Prospect,Jun,27
-2026,4131,Royal Oak/Cordova Bay/Prospect,Jul,18
+2026,4131,Royal Oak/Cordova Bay/Prospect,Jul,19
+2026,4131,Royal Oak/Cordova Bay/Prospect,Aug,21
 2026,4132,Central Saanich,Jan,27
 2026,4132,Central Saanich,Feb,18
 2026,4132,Central Saanich,Mar,25
 2026,4132,Central Saanich,Apr,23
 2026,4132,Central Saanich,May,21
 2026,4132,Central Saanich,Jun,13
-2026,4132,Central Saanich,Jul,15
+2026,4132,Central Saanich,Jul,19
+2026,4132,Central Saanich,Aug,23
 2026,4133,North Saanich,Jan,6
 2026,4133,North Saanich,Feb,4
 2026,4133,North Saanich,Mar,10
 2026,4133,North Saanich,Apr,4
 2026,4133,North Saanich,May,8
 2026,4133,North Saanich,Jun,3
-2026,4133,North Saanich,Jul,11
+2026,4133,North Saanich,Jul,12
+2026,4133,North Saanich,Aug,8
 2026,4134,Sidney,Jan,27
 2026,4134,Sidney,Feb,28
 2026,4134,Sidney,Mar,26
 2026,4134,Sidney,Apr,20
 2026,4134,Sidney,May,23
 2026,4134,Sidney,Jun,16
-2026,4134,Sidney,Jul,17
+2026,4134,Sidney,Jul,20
+2026,4134,Sidney,Aug,18
 2026,4141,Salt Spring Island,Jan,7
 2026,4141,Salt Spring Island,Feb,8
 2026,4141,Salt Spring Island,Mar,14
@@ -51603,13 +51762,15 @@ year,chsa_code,chsa_name,month,deaths
 2026,4141,Salt Spring Island,May,9
 2026,4141,Salt Spring Island,Jun,9
 2026,4141,Salt Spring Island,Jul,8
+2026,4141,Salt Spring Island,Aug,11
 2026,4142,Pender/Galiano/Saturna/Mayne,Jan,4
 2026,4142,Pender/Galiano/Saturna/Mayne,Feb,9
 2026,4142,Pender/Galiano/Saturna/Mayne,Mar,1
 2026,4142,Pender/Galiano/Saturna/Mayne,Apr,5
 2026,4142,Pender/Galiano/Saturna/Mayne,May,8
-2026,4142,Pender/Galiano/Saturna/Mayne,Jun,6
+2026,4142,Pender/Galiano/Saturna/Mayne,Jun,7
 2026,4142,Pender/Galiano/Saturna/Mayne,Jul,5
+2026,4142,Pender/Galiano/Saturna/Mayne,Aug,3
 2026,4211,South Cowichan,Jan,10
 2026,4211,South Cowichan,Feb,19
 2026,4211,South Cowichan,Mar,17
@@ -51617,13 +51778,15 @@ year,chsa_code,chsa_name,month,deaths
 2026,4211,South Cowichan,May,14
 2026,4211,South Cowichan,Jun,18
 2026,4211,South Cowichan,Jul,14
+2026,4211,South Cowichan,Aug,14
 2026,4212,Central Cowichan,Jan,49
 2026,4212,Central Cowichan,Feb,42
 2026,4212,Central Cowichan,Mar,40
 2026,4212,Central Cowichan,Apr,47
 2026,4212,Central Cowichan,May,50
 2026,4212,Central Cowichan,Jun,54
-2026,4212,Central Cowichan,Jul,35
+2026,4212,Central Cowichan,Jul,38
+2026,4212,Central Cowichan,Aug,52
 2026,4220,Cowichan Valley West,Jan,8
 2026,4220,Cowichan Valley West,Feb,5
 2026,4220,Cowichan Valley West,Mar,4
@@ -51631,20 +51794,23 @@ year,chsa_code,chsa_name,month,deaths
 2026,4220,Cowichan Valley West,May,8
 2026,4220,Cowichan Valley West,Jun,9
 2026,4220,Cowichan Valley West,Jul,4
+2026,4220,Cowichan Valley West,Aug,4
 2026,4231,Ladysmith,Jan,10
 2026,4231,Ladysmith,Feb,12
 2026,4231,Ladysmith,Mar,14
 2026,4231,Ladysmith,Apr,10
 2026,4231,Ladysmith,May,13
 2026,4231,Ladysmith,Jun,7
-2026,4231,Ladysmith,Jul,6
+2026,4231,Ladysmith,Jul,7
+2026,4231,Ladysmith,Aug,7
 2026,4232,Ladysmith Rural,Jan,3
 2026,4232,Ladysmith Rural,Feb,1
 2026,4232,Ladysmith Rural,Mar,1
 2026,4232,Ladysmith Rural,Apr,3
 2026,4232,Ladysmith Rural,May,5
 2026,4232,Ladysmith Rural,Jun,1
-2026,4232,Ladysmith Rural,Jul,4
+2026,4232,Ladysmith Rural,Jul,5
+2026,4232,Ladysmith Rural,Aug,4
 2026,4233,Chemainus,Jan,14
 2026,4233,Chemainus,Feb,9
 2026,4233,Chemainus,Mar,10
@@ -51652,6 +51818,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,4233,Chemainus,May,17
 2026,4233,Chemainus,Jun,5
 2026,4233,Chemainus,Jul,5
+2026,4233,Chemainus,Aug,9
 2026,4234,Penelakut and Thetis Islands,Jan,1
 2026,4234,Penelakut and Thetis Islands,Feb,1
 2026,4234,Penelakut and Thetis Islands,Mar,1
@@ -51659,41 +51826,47 @@ year,chsa_code,chsa_name,month,deaths
 2026,4234,Penelakut and Thetis Islands,May,1
 2026,4234,Penelakut and Thetis Islands,Jun,1
 2026,4234,Penelakut and Thetis Islands,Jul,0
+2026,4234,Penelakut and Thetis Islands,Aug,0
 2026,4241,Downtown Nanaimo,Jan,26
 2026,4241,Downtown Nanaimo,Feb,30
-2026,4241,Downtown Nanaimo,Mar,29
-2026,4241,Downtown Nanaimo,Apr,36
+2026,4241,Downtown Nanaimo,Mar,30
+2026,4241,Downtown Nanaimo,Apr,38
 2026,4241,Downtown Nanaimo,May,17
 2026,4241,Downtown Nanaimo,Jun,25
-2026,4241,Downtown Nanaimo,Jul,18
+2026,4241,Downtown Nanaimo,Jul,24
+2026,4241,Downtown Nanaimo,Aug,15
 2026,4242,Departure Bay,Jan,29
 2026,4242,Departure Bay,Feb,27
 2026,4242,Departure Bay,Mar,24
 2026,4242,Departure Bay,Apr,23
 2026,4242,Departure Bay,May,29
 2026,4242,Departure Bay,Jun,25
-2026,4242,Departure Bay,Jul,32
+2026,4242,Departure Bay,Jul,34
+2026,4242,Departure Bay,Aug,16
 2026,4243,Nanaimo North/Lantzville,Jan,34
 2026,4243,Nanaimo North/Lantzville,Feb,20
 2026,4243,Nanaimo North/Lantzville,Mar,39
 2026,4243,Nanaimo North/Lantzville,Apr,30
-2026,4243,Nanaimo North/Lantzville,May,34
-2026,4243,Nanaimo North/Lantzville,Jun,39
-2026,4243,Nanaimo North/Lantzville,Jul,29
+2026,4243,Nanaimo North/Lantzville,May,35
+2026,4243,Nanaimo North/Lantzville,Jun,40
+2026,4243,Nanaimo North/Lantzville,Jul,37
+2026,4243,Nanaimo North/Lantzville,Aug,32
 2026,4244,Nanaimo South,Jan,20
 2026,4244,Nanaimo South,Feb,17
 2026,4244,Nanaimo South,Mar,14
 2026,4244,Nanaimo South,Apr,16
 2026,4244,Nanaimo South,May,23
 2026,4244,Nanaimo South,Jun,23
-2026,4244,Nanaimo South,Jul,10
+2026,4244,Nanaimo South,Jul,15
+2026,4244,Nanaimo South,Aug,9
 2026,4245,Nanaimo West/Rural,Jan,4
 2026,4245,Nanaimo West/Rural,Feb,6
 2026,4245,Nanaimo West/Rural,Mar,3
 2026,4245,Nanaimo West/Rural,Apr,8
 2026,4245,Nanaimo West/Rural,May,4
 2026,4245,Nanaimo West/Rural,Jun,2
-2026,4245,Nanaimo West/Rural,Jul,1
+2026,4245,Nanaimo West/Rural,Jul,2
+2026,4245,Nanaimo West/Rural,Aug,3
 2026,4246,Cedar/Wellington,Jan,8
 2026,4246,Cedar/Wellington,Feb,6
 2026,4246,Cedar/Wellington,Mar,3
@@ -51701,41 +51874,47 @@ year,chsa_code,chsa_name,month,deaths
 2026,4246,Cedar/Wellington,May,9
 2026,4246,Cedar/Wellington,Jun,5
 2026,4246,Cedar/Wellington,Jul,11
+2026,4246,Cedar/Wellington,Aug,6
 2026,4247,Gabriola Island,Jan,4
 2026,4247,Gabriola Island,Feb,3
 2026,4247,Gabriola Island,Mar,4
 2026,4247,Gabriola Island,Apr,4
 2026,4247,Gabriola Island,May,9
 2026,4247,Gabriola Island,Jun,7
-2026,4247,Gabriola Island,Jul,1
+2026,4247,Gabriola Island,Jul,3
+2026,4247,Gabriola Island,Aug,3
 2026,4251,Parksville,Jan,33
 2026,4251,Parksville,Feb,35
 2026,4251,Parksville,Mar,25
 2026,4251,Parksville,Apr,22
 2026,4251,Parksville,May,26
-2026,4251,Parksville,Jun,16
-2026,4251,Parksville,Jul,19
+2026,4251,Parksville,Jun,17
+2026,4251,Parksville,Jul,25
+2026,4251,Parksville,Aug,28
 2026,4252,Qualicum Beach,Jan,25
 2026,4252,Qualicum Beach,Feb,18
 2026,4252,Qualicum Beach,Mar,27
 2026,4252,Qualicum Beach,Apr,21
 2026,4252,Qualicum Beach,May,20
 2026,4252,Qualicum Beach,Jun,26
-2026,4252,Qualicum Beach,Jul,12
+2026,4252,Qualicum Beach,Jul,14
+2026,4252,Qualicum Beach,Aug,13
 2026,4253,Oceanside Rural,Jan,26
 2026,4253,Oceanside Rural,Feb,26
 2026,4253,Oceanside Rural,Mar,24
 2026,4253,Oceanside Rural,Apr,18
 2026,4253,Oceanside Rural,May,18
 2026,4253,Oceanside Rural,Jun,15
-2026,4253,Oceanside Rural,Jul,15
+2026,4253,Oceanside Rural,Jul,18
+2026,4253,Oceanside Rural,Aug,22
 2026,4261,Port Alberni,Jan,36
 2026,4261,Port Alberni,Feb,29
 2026,4261,Port Alberni,Mar,30
 2026,4261,Port Alberni,Apr,22
 2026,4261,Port Alberni,May,25
 2026,4261,Port Alberni,Jun,25
-2026,4261,Port Alberni,Jul,27
+2026,4261,Port Alberni,Jul,33
+2026,4261,Port Alberni,Aug,16
 2026,4262,Alberni Valley/Bamfield,Jan,4
 2026,4262,Alberni Valley/Bamfield,Feb,1
 2026,4262,Alberni Valley/Bamfield,Mar,5
@@ -51743,55 +51922,63 @@ year,chsa_code,chsa_name,month,deaths
 2026,4262,Alberni Valley/Bamfield,May,5
 2026,4262,Alberni Valley/Bamfield,Jun,1
 2026,4262,Alberni Valley/Bamfield,Jul,1
+2026,4262,Alberni Valley/Bamfield,Aug,2
 2026,4263,West Coast,Jan,4
 2026,4263,West Coast,Feb,2
 2026,4263,West Coast,Mar,3
 2026,4263,West Coast,Apr,5
 2026,4263,West Coast,May,4
 2026,4263,West Coast,Jun,1
-2026,4263,West Coast,Jul,6
+2026,4263,West Coast,Jul,7
+2026,4263,West Coast,Aug,1
 2026,4311,Comox,Jan,24
 2026,4311,Comox,Feb,20
 2026,4311,Comox,Mar,24
 2026,4311,Comox,Apr,19
 2026,4311,Comox,May,17
 2026,4311,Comox,Jun,20
-2026,4311,Comox,Jul,13
+2026,4311,Comox,Jul,18
+2026,4311,Comox,Aug,11
 2026,4312,Comox Valley Rural,Jan,12
 2026,4312,Comox Valley Rural,Feb,20
 2026,4312,Comox Valley Rural,Mar,14
 2026,4312,Comox Valley Rural,Apr,14
 2026,4312,Comox Valley Rural,May,17
-2026,4312,Comox Valley Rural,Jun,10
-2026,4312,Comox Valley Rural,Jul,11
+2026,4312,Comox Valley Rural,Jun,11
+2026,4312,Comox Valley Rural,Jul,13
+2026,4312,Comox Valley Rural,Aug,10
 2026,4313,Courtenay,Jan,37
 2026,4313,Courtenay,Feb,29
 2026,4313,Courtenay,Mar,41
 2026,4313,Courtenay,Apr,36
 2026,4313,Courtenay,May,36
 2026,4313,Courtenay,Jun,38
-2026,4313,Courtenay,Jul,24
+2026,4313,Courtenay,Jul,27
+2026,4313,Courtenay,Aug,18
 2026,4321,Campbell River,Jan,60
 2026,4321,Campbell River,Feb,40
 2026,4321,Campbell River,Mar,26
 2026,4321,Campbell River,Apr,32
 2026,4321,Campbell River,May,40
 2026,4321,Campbell River,Jun,42
-2026,4321,Campbell River,Jul,27
+2026,4321,Campbell River,Jul,31
+2026,4321,Campbell River,Aug,28
 2026,4322,Campbell River Rural,Jan,11
 2026,4322,Campbell River Rural,Feb,2
 2026,4322,Campbell River Rural,Mar,6
 2026,4322,Campbell River Rural,Apr,11
 2026,4322,Campbell River Rural,May,10
 2026,4322,Campbell River Rural,Jun,4
-2026,4322,Campbell River Rural,Jul,8
+2026,4322,Campbell River Rural,Jul,11
+2026,4322,Campbell River Rural,Aug,1
 2026,4330,Vancouver Island West,Jan,0
 2026,4330,Vancouver Island West,Feb,0
 2026,4330,Vancouver Island West,Mar,1
 2026,4330,Vancouver Island West,Apr,3
 2026,4330,Vancouver Island West,May,2
 2026,4330,Vancouver Island West,Jun,2
-2026,4330,Vancouver Island West,Jul,4
+2026,4330,Vancouver Island West,Jul,5
+2026,4330,Vancouver Island West,Aug,0
 2026,4341,Port Hardy/Port Alice,Jan,7
 2026,4341,Port Hardy/Port Alice,Feb,8
 2026,4341,Port Hardy/Port Alice,Mar,19
@@ -51799,6 +51986,15 @@ year,chsa_code,chsa_name,month,deaths
 2026,4341,Port Hardy/Port Alice,May,7
 2026,4341,Port Hardy/Port Alice,Jun,6
 2026,4341,Port Hardy/Port Alice,Jul,4
+2026,4341,Port Hardy/Port Alice,Aug,6
+2026,4342,Port McNeill/Sointula,Jan,0
+2026,4342,Port McNeill/Sointula,Feb,0
+2026,4342,Port McNeill/Sointula,Mar,0
+2026,4342,Port McNeill/Sointula,Apr,0
+2026,4342,Port McNeill/Sointula,May,0
+2026,4342,Port McNeill/Sointula,Jun,0
+2026,4342,Port McNeill/Sointula,Jul,0
+2026,4342,Port McNeill/Sointula,Aug,1
 2026,4343,Vancouver Island North Remote,Jan,2
 2026,4343,Vancouver Island North Remote,Feb,2
 2026,4343,Vancouver Island North Remote,Mar,4
@@ -51806,13 +52002,15 @@ year,chsa_code,chsa_name,month,deaths
 2026,4343,Vancouver Island North Remote,May,3
 2026,4343,Vancouver Island North Remote,Jun,1
 2026,4343,Vancouver Island North Remote,Jul,2
+2026,4343,Vancouver Island North Remote,Aug,3
 2026,5101,Haida Gwaii South,Jan,4
 2026,5101,Haida Gwaii South,Feb,1
 2026,5101,Haida Gwaii South,Mar,1
 2026,5101,Haida Gwaii South,Apr,3
 2026,5101,Haida Gwaii South,May,3
 2026,5101,Haida Gwaii South,Jun,1
-2026,5101,Haida Gwaii South,Jul,1
+2026,5101,Haida Gwaii South,Jul,2
+2026,5101,Haida Gwaii South,Aug,1
 2026,5102,Haida Gwaii North,Jan,1
 2026,5102,Haida Gwaii North,Feb,1
 2026,5102,Haida Gwaii North,Mar,2
@@ -51820,6 +52018,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,5102,Haida Gwaii North,May,1
 2026,5102,Haida Gwaii North,Jun,4
 2026,5102,Haida Gwaii North,Jul,0
+2026,5102,Haida Gwaii North,Aug,3
 2026,5110,Snow Country,Jan,0
 2026,5110,Snow Country,Feb,0
 2026,5110,Snow Country,Mar,0
@@ -51827,27 +52026,31 @@ year,chsa_code,chsa_name,month,deaths
 2026,5110,Snow Country,May,0
 2026,5110,Snow Country,Jun,2
 2026,5110,Snow Country,Jul,0
+2026,5110,Snow Country,Aug,0
 2026,5121,Prince Rupert City Centre,Jan,4
 2026,5121,Prince Rupert City Centre,Feb,6
 2026,5121,Prince Rupert City Centre,Mar,14
 2026,5121,Prince Rupert City Centre,Apr,10
 2026,5121,Prince Rupert City Centre,May,7
 2026,5121,Prince Rupert City Centre,Jun,13
-2026,5121,Prince Rupert City Centre,Jul,4
+2026,5121,Prince Rupert City Centre,Jul,7
+2026,5121,Prince Rupert City Centre,Aug,7
 2026,5122,Prince Rupert Rural,Jan,2
 2026,5122,Prince Rupert Rural,Feb,0
 2026,5122,Prince Rupert Rural,Mar,2
 2026,5122,Prince Rupert Rural,Apr,0
 2026,5122,Prince Rupert Rural,May,0
 2026,5122,Prince Rupert Rural,Jun,1
-2026,5122,Prince Rupert Rural,Jul,0
+2026,5122,Prince Rupert Rural,Jul,1
+2026,5122,Prince Rupert Rural,Aug,1
 2026,5130,Upper Skeena,Jan,1
 2026,5130,Upper Skeena,Feb,4
 2026,5130,Upper Skeena,Mar,5
 2026,5130,Upper Skeena,Apr,4
 2026,5130,Upper Skeena,May,8
 2026,5130,Upper Skeena,Jun,9
-2026,5130,Upper Skeena,Jul,2
+2026,5130,Upper Skeena,Jul,3
+2026,5130,Upper Skeena,Aug,0
 2026,5141,Smithers Town Centre,Jan,7
 2026,5141,Smithers Town Centre,Feb,4
 2026,5141,Smithers Town Centre,Mar,7
@@ -51855,6 +52058,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,5141,Smithers Town Centre,May,5
 2026,5141,Smithers Town Centre,Jun,6
 2026,5141,Smithers Town Centre,Jul,7
+2026,5141,Smithers Town Centre,Aug,8
 2026,5142,Smithers Rural,Jan,4
 2026,5142,Smithers Rural,Feb,5
 2026,5142,Smithers Rural,Mar,2
@@ -51862,20 +52066,23 @@ year,chsa_code,chsa_name,month,deaths
 2026,5142,Smithers Rural,May,2
 2026,5142,Smithers Rural,Jun,4
 2026,5142,Smithers Rural,Jul,4
+2026,5142,Smithers Rural,Aug,3
 2026,5143,Houston,Jan,1
 2026,5143,Houston,Feb,2
 2026,5143,Houston,Mar,2
 2026,5143,Houston,Apr,1
 2026,5143,Houston,May,2
 2026,5143,Houston,Jun,2
-2026,5143,Houston,Jul,2
+2026,5143,Houston,Jul,4
+2026,5143,Houston,Aug,1
 2026,5150,Kitimat,Jan,6
 2026,5150,Kitimat,Feb,5
 2026,5150,Kitimat,Mar,6
 2026,5150,Kitimat,Apr,10
 2026,5150,Kitimat,May,7
 2026,5150,Kitimat,Jun,5
-2026,5150,Kitimat,Jul,3
+2026,5150,Kitimat,Jul,5
+2026,5150,Kitimat,Aug,8
 2026,5160,Stikine,Jan,0
 2026,5160,Stikine,Feb,0
 2026,5160,Stikine,Mar,1
@@ -51883,20 +52090,23 @@ year,chsa_code,chsa_name,month,deaths
 2026,5160,Stikine,May,0
 2026,5160,Stikine,Jun,1
 2026,5160,Stikine,Jul,1
+2026,5160,Stikine,Aug,0
 2026,5171,Terrace City Centre,Jan,13
 2026,5171,Terrace City Centre,Feb,8
 2026,5171,Terrace City Centre,Mar,11
 2026,5171,Terrace City Centre,Apr,15
 2026,5171,Terrace City Centre,May,10
-2026,5171,Terrace City Centre,Jun,9
+2026,5171,Terrace City Centre,Jun,10
 2026,5171,Terrace City Centre,Jul,7
+2026,5171,Terrace City Centre,Aug,9
 2026,5172,Terrace Rural,Jan,7
 2026,5172,Terrace Rural,Feb,3
 2026,5172,Terrace Rural,Mar,8
 2026,5172,Terrace Rural,Apr,6
 2026,5172,Terrace Rural,May,5
 2026,5172,Terrace Rural,Jun,6
-2026,5172,Terrace Rural,Jul,5
+2026,5172,Terrace Rural,Jul,6
+2026,5172,Terrace Rural,Aug,3
 2026,5180,Nisga'a,Jan,2
 2026,5180,Nisga'a,Feb,1
 2026,5180,Nisga'a,Mar,1
@@ -51904,6 +52114,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,5180,Nisga'a,May,1
 2026,5180,Nisga'a,Jun,1
 2026,5180,Nisga'a,Jul,2
+2026,5180,Nisga'a,Aug,1
 2026,5190,Telegraph Creek,Jan,1
 2026,5190,Telegraph Creek,Feb,1
 2026,5190,Telegraph Creek,Mar,1
@@ -51911,20 +52122,23 @@ year,chsa_code,chsa_name,month,deaths
 2026,5190,Telegraph Creek,May,0
 2026,5190,Telegraph Creek,Jun,3
 2026,5190,Telegraph Creek,Jul,0
+2026,5190,Telegraph Creek,Aug,0
 2026,5211,Quesnel City Centre,Jan,15
 2026,5211,Quesnel City Centre,Feb,16
 2026,5211,Quesnel City Centre,Mar,19
 2026,5211,Quesnel City Centre,Apr,12
 2026,5211,Quesnel City Centre,May,16
 2026,5211,Quesnel City Centre,Jun,14
-2026,5211,Quesnel City Centre,Jul,18
+2026,5211,Quesnel City Centre,Jul,21
+2026,5211,Quesnel City Centre,Aug,14
 2026,5212,Quesnel Rural,Jan,17
 2026,5212,Quesnel Rural,Feb,10
 2026,5212,Quesnel Rural,Mar,8
 2026,5212,Quesnel Rural,Apr,9
 2026,5212,Quesnel Rural,May,9
 2026,5212,Quesnel Rural,Jun,10
-2026,5212,Quesnel Rural,Jul,5
+2026,5212,Quesnel Rural,Jul,7
+2026,5212,Quesnel Rural,Aug,9
 2026,5221,Burns Lake Town Centre,Jan,2
 2026,5221,Burns Lake Town Centre,Feb,3
 2026,5221,Burns Lake Town Centre,Mar,2
@@ -51932,20 +52146,23 @@ year,chsa_code,chsa_name,month,deaths
 2026,5221,Burns Lake Town Centre,May,0
 2026,5221,Burns Lake Town Centre,Jun,2
 2026,5221,Burns Lake Town Centre,Jul,1
+2026,5221,Burns Lake Town Centre,Aug,2
 2026,5222,Burns Lake South,Jan,0
 2026,5222,Burns Lake South,Feb,1
 2026,5222,Burns Lake South,Mar,0
 2026,5222,Burns Lake South,Apr,1
 2026,5222,Burns Lake South,May,0
 2026,5222,Burns Lake South,Jun,1
-2026,5222,Burns Lake South,Jul,1
+2026,5222,Burns Lake South,Jul,2
+2026,5222,Burns Lake South,Aug,0
 2026,5223,Burns Lake North,Jan,5
 2026,5223,Burns Lake North,Feb,0
 2026,5223,Burns Lake North,Mar,3
 2026,5223,Burns Lake North,Apr,3
-2026,5223,Burns Lake North,May,4
+2026,5223,Burns Lake North,May,5
 2026,5223,Burns Lake North,Jun,2
 2026,5223,Burns Lake North,Jul,4
+2026,5223,Burns Lake North,Aug,2
 2026,5231,Vanderhoof,Jan,5
 2026,5231,Vanderhoof,Feb,7
 2026,5231,Vanderhoof,Mar,7
@@ -51953,6 +52170,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,5231,Vanderhoof,May,5
 2026,5231,Vanderhoof,Jun,12
 2026,5231,Vanderhoof,Jul,10
+2026,5231,Vanderhoof,Aug,7
 2026,5232,Vanderhoof Rural,Jan,0
 2026,5232,Vanderhoof Rural,Feb,0
 2026,5232,Vanderhoof Rural,Mar,0
@@ -51960,20 +52178,23 @@ year,chsa_code,chsa_name,month,deaths
 2026,5232,Vanderhoof Rural,May,2
 2026,5232,Vanderhoof Rural,Jun,0
 2026,5232,Vanderhoof Rural,Jul,0
+2026,5232,Vanderhoof Rural,Aug,0
 2026,5233,Fort St. James North,Jan,7
 2026,5233,Fort St. James North,Feb,3
 2026,5233,Fort St. James North,Mar,2
 2026,5233,Fort St. James North,Apr,6
 2026,5233,Fort St. James North,May,8
 2026,5233,Fort St. James North,Jun,4
-2026,5233,Fort St. James North,Jul,4
+2026,5233,Fort St. James North,Jul,6
+2026,5233,Fort St. James North,Aug,5
 2026,5234,Fraser Lake,Jan,1
 2026,5234,Fraser Lake,Feb,1
 2026,5234,Fraser Lake,Mar,6
 2026,5234,Fraser Lake,Apr,3
 2026,5234,Fraser Lake,May,2
 2026,5234,Fraser Lake,Jun,0
-2026,5234,Fraser Lake,Jul,4
+2026,5234,Fraser Lake,Jul,5
+2026,5234,Fraser Lake,Aug,2
 2026,5241,Prince George City - North,Jan,21
 2026,5241,Prince George City - North,Feb,8
 2026,5241,Prince George City - North,Mar,11
@@ -51981,20 +52202,23 @@ year,chsa_code,chsa_name,month,deaths
 2026,5241,Prince George City - North,May,9
 2026,5241,Prince George City - North,Jun,14
 2026,5241,Prince George City - North,Jul,7
+2026,5241,Prince George City - North,Aug,5
 2026,5242,Prince George City - Central,Jan,60
 2026,5242,Prince George City - Central,Feb,42
 2026,5242,Prince George City - Central,Mar,50
 2026,5242,Prince George City - Central,Apr,41
 2026,5242,Prince George City - Central,May,48
 2026,5242,Prince George City - Central,Jun,46
-2026,5242,Prince George City - Central,Jul,31
+2026,5242,Prince George City - Central,Jul,38
+2026,5242,Prince George City - Central,Aug,29
 2026,5243,Prince George City - Southwest,Jan,8
 2026,5243,Prince George City - Southwest,Feb,9
 2026,5243,Prince George City - Southwest,Mar,9
 2026,5243,Prince George City - Southwest,Apr,9
 2026,5243,Prince George City - Southwest,May,7
 2026,5243,Prince George City - Southwest,Jun,7
-2026,5243,Prince George City - Southwest,Jul,5
+2026,5243,Prince George City - Southwest,Jul,7
+2026,5243,Prince George City - Southwest,Aug,5
 2026,5244,Prince George Southwest Rural,Jan,6
 2026,5244,Prince George Southwest Rural,Feb,5
 2026,5244,Prince George Southwest Rural,Mar,4
@@ -52002,6 +52226,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,5244,Prince George Southwest Rural,May,7
 2026,5244,Prince George Southwest Rural,Jun,5
 2026,5244,Prince George Southwest Rural,Jul,3
+2026,5244,Prince George Southwest Rural,Aug,3
 2026,5245,Prince George North Fraser Rural,Jan,1
 2026,5245,Prince George North Fraser Rural,Feb,3
 2026,5245,Prince George North Fraser Rural,Mar,7
@@ -52009,6 +52234,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,5245,Prince George North Fraser Rural,May,4
 2026,5245,Prince George North Fraser Rural,Jun,5
 2026,5245,Prince George North Fraser Rural,Jul,4
+2026,5245,Prince George North Fraser Rural,Aug,6
 2026,5246,McBride,Jan,3
 2026,5246,McBride,Feb,4
 2026,5246,McBride,Mar,2
@@ -52016,6 +52242,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,5246,McBride,May,1
 2026,5246,McBride,Jun,0
 2026,5246,McBride,Jul,1
+2026,5246,McBride,Aug,1
 2026,5247,Mackenzie,Jan,6
 2026,5247,Mackenzie,Feb,3
 2026,5247,Mackenzie,Mar,5
@@ -52023,13 +52250,15 @@ year,chsa_code,chsa_name,month,deaths
 2026,5247,Mackenzie,May,3
 2026,5247,Mackenzie,Jun,2
 2026,5247,Mackenzie,Jul,2
+2026,5247,Mackenzie,Aug,2
 2026,5248,Valemount,Jan,2
 2026,5248,Valemount,Feb,2
 2026,5248,Valemount,Mar,1
 2026,5248,Valemount,Apr,2
 2026,5248,Valemount,May,0
 2026,5248,Valemount,Jun,0
-2026,5248,Valemount,Jul,1
+2026,5248,Valemount,Jul,2
+2026,5248,Valemount,Aug,1
 2026,5311,Dawson Creek,Jan,12
 2026,5311,Dawson Creek,Feb,13
 2026,5311,Dawson Creek,Mar,19
@@ -52037,13 +52266,15 @@ year,chsa_code,chsa_name,month,deaths
 2026,5311,Dawson Creek,May,10
 2026,5311,Dawson Creek,Jun,17
 2026,5311,Dawson Creek,Jul,14
+2026,5311,Dawson Creek,Aug,9
 2026,5312,Chetwynd,Jan,2
 2026,5312,Chetwynd,Feb,2
 2026,5312,Chetwynd,Mar,3
 2026,5312,Chetwynd,Apr,7
 2026,5312,Chetwynd,May,1
 2026,5312,Chetwynd,Jun,4
-2026,5312,Chetwynd,Jul,7
+2026,5312,Chetwynd,Jul,8
+2026,5312,Chetwynd,Aug,1
 2026,5313,Tumbler Ridge,Jan,0
 2026,5313,Tumbler Ridge,Feb,9
 2026,5313,Tumbler Ridge,Mar,2
@@ -52051,20 +52282,23 @@ year,chsa_code,chsa_name,month,deaths
 2026,5313,Tumbler Ridge,May,1
 2026,5313,Tumbler Ridge,Jun,4
 2026,5313,Tumbler Ridge,Jul,1
+2026,5313,Tumbler Ridge,Aug,2
 2026,5314,Peace River South Rural,Jan,5
 2026,5314,Peace River South Rural,Feb,3
 2026,5314,Peace River South Rural,Mar,3
 2026,5314,Peace River South Rural,Apr,3
 2026,5314,Peace River South Rural,May,6
 2026,5314,Peace River South Rural,Jun,2
-2026,5314,Peace River South Rural,Jul,5
+2026,5314,Peace River South Rural,Jul,7
+2026,5314,Peace River South Rural,Aug,2
 2026,5321,Fort St John,Jan,14
 2026,5321,Fort St John,Feb,7
 2026,5321,Fort St John,Mar,13
 2026,5321,Fort St John,Apr,9
-2026,5321,Fort St John,May,18
+2026,5321,Fort St John,May,19
 2026,5321,Fort St John,Jun,8
-2026,5321,Fort St John,Jul,3
+2026,5321,Fort St John,Jul,6
+2026,5321,Fort St John,Aug,8
 2026,5322,Hudson's Hope,Jan,0
 2026,5322,Hudson's Hope,Feb,1
 2026,5322,Hudson's Hope,Mar,1
@@ -52072,6 +52306,7 @@ year,chsa_code,chsa_name,month,deaths
 2026,5322,Hudson's Hope,May,1
 2026,5322,Hudson's Hope,Jun,3
 2026,5322,Hudson's Hope,Jul,1
+2026,5322,Hudson's Hope,Aug,1
 2026,5323,Peace River North Rural,Jan,5
 2026,5323,Peace River North Rural,Feb,5
 2026,5323,Peace River North Rural,Mar,2
@@ -52079,13 +52314,15 @@ year,chsa_code,chsa_name,month,deaths
 2026,5323,Peace River North Rural,May,7
 2026,5323,Peace River North Rural,Jun,5
 2026,5323,Peace River North Rural,Jul,6
+2026,5323,Peace River North Rural,Aug,5
 2026,5331,Fort Nelson Population Centre,Jan,6
 2026,5331,Fort Nelson Population Centre,Feb,1
 2026,5331,Fort Nelson Population Centre,Mar,4
 2026,5331,Fort Nelson Population Centre,Apr,3
 2026,5331,Fort Nelson Population Centre,May,0
 2026,5331,Fort Nelson Population Centre,Jun,2
-2026,5331,Fort Nelson Population Centre,Jul,1
+2026,5331,Fort Nelson Population Centre,Jul,2
+2026,5331,Fort Nelson Population Centre,Aug,3
 2026,5332,Northern Boreal,Jan,0
 2026,5332,Northern Boreal,Feb,0
 2026,5332,Northern Boreal,Mar,1
@@ -52093,10 +52330,12 @@ year,chsa_code,chsa_name,month,deaths
 2026,5332,Northern Boreal,May,0
 2026,5332,Northern Boreal,Jun,0
 2026,5332,Northern Boreal,Jul,0
+2026,5332,Northern Boreal,Aug,0
 2026,UNKN,Unknown CHSA,Jan,31
 2026,UNKN,Unknown CHSA,Feb,37
 2026,UNKN,Unknown CHSA,Mar,37
-2026,UNKN,Unknown CHSA,Apr,34
+2026,UNKN,Unknown CHSA,Apr,35
 2026,UNKN,Unknown CHSA,May,37
-2026,UNKN,Unknown CHSA,Jun,45
-2026,UNKN,Unknown CHSA,Jul,27
+2026,UNKN,Unknown CHSA,Jun,46
+2026,UNKN,Unknown CHSA,Jul,37
+2026,UNKN,Unknown CHSA,Aug,36
