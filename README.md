@@ -43,7 +43,7 @@ By default, the program:
 
 - starts at 2007.
 - ends at the current year.
-- catches PDFs in `data/pdfs`.
+- caches PDFs in `data/pdfs`.
 - writes CSV output to `data/out`.
 
 ### Specify a year range
